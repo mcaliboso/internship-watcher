@@ -25,16 +25,21 @@ class FilterTests(unittest.TestCase):
         for t in ("Software Engineer Intern", "Machine Learning Internship", "Data Science Co-op", "Full-Stack Intern"):
             self.assertTrue(self.ok(t), t)
         for t in ("Software Engineer", "Internal Tools Software Engineer", "International Data Lead", "Marketing Intern",
-                  "AI Sales Intern", "Data Center Intern", "Software Intern - Summer 2020"):
+                  "AI Sales Intern", "Data Center Intern", "Software Intern - Summer 2020",
+                  "ML Intern (PhD)", "Ph.D. Data Science Intern", "Doctoral AI Intern"):
             self.assertFalse(self.ok(t), t)
         self.assertTrue(self.ok("Software Engineer", is_intern=True))
         self.assertTrue(self.ok("Engineering Intern", category="Software"))
 
     def test_locations(self):
         us = {"us_only": True}
-        for p in ("Boston, MA", "Remote", "New York", "United States", "San Mateo, CA, USA"):
+        for p in ("Boston, MA", "Remote", "New York", "United States", "San Mateo, CA, USA", "Palo Alto", "LA",
+                  "San Jose - HQ", "Atlanta, Georgia", "Washington, D.C.", "Plano TX 75024", "Vancouver, WA", "London, KY",
+                  "Albuquerque, New Mexico", "Ontario, CA", "In-Office", "Remote in UK; Texas", "Indianapolis, IN"):
             self.assertTrue(self.ok("Software Intern", us, places=[p]), p)
-        for p in ("London, UK", "Toronto, ON, Canada", "Bengaluru, India", "Remote - Germany"):
+        for p in ("London, UK", "Toronto, ON, Canada", "Bengaluru, India", "Remote - Germany", "London", "Tokyo",
+                  "Hybrid London", "Berlin, DE", "Pune, IN", "Toronto, ON, CA", "Vancouver, British Columbia",
+                  "Paris; Zurich", "Hong Kong, Singapore"):
             self.assertFalse(self.ok("Software Intern", us, places=[p]), p)
         self.assertTrue(self.ok("Software Intern", {"us_only": True, "extra_locations": ["Toronto"]}, places=["Toronto, ON"]))
 

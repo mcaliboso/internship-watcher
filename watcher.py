@@ -36,11 +36,45 @@ BOARD_API = {
 UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", re.I)
 INTERN = re.compile(r"\b(interns?|internships?|co-?ops?)\b", re.I)
 US = re.compile(
-    r"\b(united states|usa|u\.s\.|us|remote in us|"
-    r"new york|nyc|san francisco|sf|los angeles|seattle|chicago|boston|austin)\b|"
-    r",\s*(A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b(?!,\s*Canada)",
+    r"\b(united states|usa|u\.s\.a?|us|new york|nyc|san francisco|sf|los angeles|seattle|chicago|boston|austin)\b|"
+    r",\s*(A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b",
     re.I,
 )
+FOREIGN = re.compile(
+    r"\b(canada|united kingdom|uk|(?<!new )england|scotland|wales|ireland|france|germany|spain|portugal|italy|"
+    r"netherlands|belgium|switzerland|austria|poland|czechia|czech republic|romania|hungary|greece|sweden|norway|"
+    r"denmark|finland|estonia|lithuania|latvia|ukraine|serbia|bulgaria|croatia|turkey|türkiye|israel|egypt|nigeria|"
+    r"kenya|south africa|united arab emirates|uae|qatar|saudi arabia|azerbaijan|india|pakistan|bangladesh|sri lanka|"
+    r"china|hong kong|taiwan|japan|korea|singapore|malaysia|indonesia|thailand|vietnam|philippines|australia|"
+    r"new zealand|(?<!new )mexico|brazil|argentina|chile|colombia|costa rica|emea|apac|latam|europe)\b",
+    re.I,
+)
+# Checked after US, so "London, KY" and "Vancouver, WA" count as US.
+FOREIGN_CITY = re.compile(
+    r"\b(london|edinburgh|dublin|paris|berlin|munich|münchen|hamburg|frankfurt|tübingen|zurich|zürich|geneva|lausanne|"
+    r"amsterdam|rotterdam|brussels|madrid|barcelona|lisbon|milan|warsaw|warszawa|krakow|kraków|wrocław|prague|vienna|"
+    r"linz|budapest|bucharest|stockholm|copenhagen|oslo|helsinki|tel aviv|istanbul|dubai|abu dhabi|doha|baku|tokyo|"
+    r"osaka|seoul|beijing|shanghai|shenzhen|hangzhou|taipei|bengaluru|bangalore|hyderabad|mumbai|pune|chennai|gurgaon|"
+    r"gurugram|noida|new delhi|delhi|sydney|melbourne|são paulo|sao paulo|mexico city|toronto|ontario|montreal|montréal|"
+    r"quebec|québec|vancouver|british columbia|alberta|calgary|edmonton|ottawa|waterloo|kitchener|mississauga|markham|"
+    r"winnipeg|halifax|nova scotia|manitoba|saskatchewan)\b",
+    re.I,
+)
+# Country codes that look like states: Berlin, DE / Pune, IN / Toronto, ON, CA
+AMBIGUOUS_CODE = re.compile(r",\s*(DE|IN|CA)$", re.I)
+
+
+def is_foreign(place):
+    """True only when a place is recognisably outside the US; unclear places are not foreign."""
+    place = place.strip()
+    if re.search(r"\b(united states|usa)\b", place, re.I):
+        return False
+    if FOREIGN.search(place):
+        return True
+    city = FOREIGN_CITY.search(place)
+    if city and AMBIGUOUS_CODE.search(place) and place.lower() != "ontario, ca":
+        return True
+    return bool(city) and not US.search(place)
 
 
 # ---------- helpers ----------
@@ -123,10 +157,8 @@ class Filters:
     def location_ok(self, job):
         if not self.us_only or not job["locations"]:
             return True
-        text = " ; ".join(job["locations"])
-        if US.search(text) or (self.locations and self.locations.search(text)):
-            return True
-        return text.strip().lower() == "remote"
+        places = [p for loc in job["locations"] for p in loc.split(";") if p.strip()]
+        return any(not is_foreign(p) or (self.locations and self.locations.search(p)) for p in places)
 
     def ok(self, job):
         return self.role_ok(job) and self.location_ok(job)

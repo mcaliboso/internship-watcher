@@ -20,10 +20,10 @@ If the logs show `notification failed (429)`, ntfy is limiting GitHub's shared a
 
 | Setting | Effect |
 |---|---|
-| `us_only` | `true` skips jobs outside the US |
+| `us_only` | `true` skips jobs whose locations are all recognisably outside the US. Unclear locations still alert |
 | `extra_locations` | Places to allow as well when `us_only` is on, such as `"Toronto"` |
 | `role_keywords` | A job title must contain one of these |
-| `exclude_keywords` | Titles containing any of these are skipped. Add `"phd"` to skip PhD roles |
+| `exclude_keywords` | Titles containing any of these are skipped, including PhD roles |
 | `feed_categories` | SimplifyJobs categories that are always included |
 | `extra_boards` | More Greenhouse, Lever or Ashby job board links to watch |
 | `max_alerts_per_check` | Above this, the rest arrive as a combined message |

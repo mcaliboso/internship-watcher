@@ -1,5 +1,5 @@
 {
-  "us_only": false,
+  "us_only": true,
   "extra_locations": [],
   "role_keywords": [
     "software", "swe", "sde", "developer", "programmer", "web development",
@@ -13,6 +13,7 @@
     "data", "analytics"
   ],
   "exclude_keywords": [
+    "phd", "ph.d", "phds", "doctoral", "doctorate", "postdoc", "postdoctoral",
     "data center", "data centre", "data entry", "sales", "marketing", "recruiting", "recruiter",
     "talent acquisition", "legal", "accounting", "human resources"
   ],
