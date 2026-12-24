@@ -1,6 +1,6 @@
 # Internship watcher
 
-Checks for new software, data, AI and ML internships about every 5 minutes on GitHub Actions and sends each new one to your phone. Tapping an alert opens the application page.
+Checks for new software, data, AI, ML and hardware internships about every 5 minutes on GitHub Actions and sends each new one to your phone. Tapping an alert opens the application page.
 
 **Sources:** the SimplifyJobs and vanshb03 internship lists, plus the public Greenhouse, Lever and Ashby job boards of every company those lists mention with a matching role. New companies are added automatically.
 

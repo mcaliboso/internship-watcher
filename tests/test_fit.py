@@ -25,6 +25,7 @@ class AssessTests(unittest.TestCase):
                    "Rising senior enrolled full-time and pursuing a Bachelor's degree",
                    "We're excited to welcome university students entering their final year before graduating",
                    "Completion of junior year.",
+                   "Have completed at least the 2nd year of a relevant degree.",
                    "Currently pursuing a PhD or master's degree in Computer Science",
                    "Only open to PhD students enrolled at a US institution whose expected graduation date is no sooner than December 2027.",
                    "Currently enrolled in a Ph.D. program in Robotics.")

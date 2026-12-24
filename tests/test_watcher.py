@@ -24,6 +24,11 @@ class FilterTests(unittest.TestCase):
     def test_roles(self):
         for t in ("Software Engineer Intern", "Machine Learning Internship", "Data Science Co-op", "Full-Stack Intern"):
             self.assertTrue(self.ok(t), t)
+        for t in ("Embedded Systems Intern", "FPGA Intern", "Electrical Engineering Co-op", "RF Hardware Intern",
+                  "Digital IC Design Intern"):
+            self.assertTrue(self.ok(t), t)
+        for t in ("Hardware Technical Program Management Intern", "Mechanical Engineering Intern", "Hardware Engineer"):
+            self.assertFalse(self.ok(t), t)
         for t in ("Software Engineer", "Internal Tools Software Engineer", "International Data Lead", "Marketing Intern",
                   "AI Sales Intern", "Data Center Intern", "Software Intern - Summer 2020",
                   "ML Intern (PhD)", "Ph.D. Data Science Intern", "Doctoral AI Intern"):
@@ -124,11 +129,11 @@ class FlowTests(unittest.TestCase):
 
     def test_config_change_is_silent(self):
         self.run_check()
-        self.board.append(job("Hardware Intern", 2))
+        self.board.append(job("Welding Intern", 2))
         self.assertEqual(self.run_check(), [])
-        self.cfg = dict(self.cfg, role_keywords=self.cfg["role_keywords"] + ["hardware"])
+        self.cfg = dict(self.cfg, role_keywords=self.cfg["role_keywords"] + ["welding"])
         self.assertEqual(self.run_check(), [])
-        self.board.append(job("Hardware Intern II", 3))
+        self.board.append(job("Welding Intern II", 3))
         self.assertEqual(len(self.run_check()), 1)
 
     def test_burst_becomes_digest_with_nothing_dropped(self):

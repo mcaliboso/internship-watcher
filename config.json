@@ -10,12 +10,19 @@
     "security engineering", "cybersecurity", "forward deployed", "computer science",
     "machine learning", "ml", "ai", "ai/ml", "artificial intelligence", "deep learning", "llm", "nlp",
     "computer vision", "reinforcement learning", "research engineer", "research scientist", "applied scientist",
-    "data", "analytics"
+    "data", "analytics",
+    "hardware", "electrical", "electronics", "electronic", "embedded", "firmware", "fpga", "asic", "rtl", "vlsi", "soc",
+    "digital design", "design verification", "verification engineer", "physical design", "circuit", "circuits", "analog",
+    "mixed-signal", "mixed signal", "pcb", "silicon", "semiconductor", "chip", "signal processing", "dsp", "rf",
+    "power electronics", "computer engineer", "computer engineering", "computer architecture", "computer architecture", "ic design", "rfic", "serdes", "signal integrity",
+    "robotics", "robot",
+    "mechatronics", "controls engineer", "controls engineering", "avionics", "wearable", "wearables"
   ],
   "exclude_keywords": [
     "phd", "ph.d", "phds", "doctoral", "doctorate", "postdoc", "postdoctoral",
     "data center", "data centre", "data entry", "sales", "marketing", "recruiting", "recruiter",
-    "talent acquisition", "legal", "accounting", "human resources"
+    "talent acquisition", "legal", "accounting", "human resources",
+    "program management", "program manager"
   ],
   "feed_categories": [
     "Software", "Software Engineering", "AI/ML/Data", "Data Science, AI & Machine Learning"

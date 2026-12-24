@@ -116,6 +116,8 @@ GRADUATE = re.compile(r"master'?s|\bM\.?S\.?c?\b|\bMEng\b|ph\.?\s?d|doctora|grad
 ENROLLED = re.compile(r"pursuing|enrolled|candidate|working towards?|student in|currently (?:in|completing)|must (?:have|be)|required", re.I)
 ALREADY = re.compile(r"\bor (?:has |have |recently )?graduated", re.I)
 EXPERIENCE = re.compile(r"\b([2-9])\+?(?:\s?[-–]\s?\d+)?\s?(?:years?|yrs?)(?: of)? (?:[\w/-]+ ){0,4}experience", re.I)
+TWO_YEARS = re.compile(r"complet\w* (?:at least |a minimum of )?(?:of )?(?:the |your |their )?"
+                       r"(?:two|three|2|3|second|third|2nd|3rd|sophomore|junior)(?: full)?(?: academic)? years?", re.I)
 EARLY_TITLE = re.compile(r"freshm[ae]n|sophomore|first[- ]year|underclass|explore|\bSTEP\b|early insight|discovery program", re.I)
 
 
@@ -161,6 +163,8 @@ def assess(title, text, graduation_year, degrees=None):
         return True, "Open to first-years", 5
     if windows and max(windows) < graduation_year:
         return False, f"graduation by {max(windows)}", 0
+    if any(len(s) < 600 and TWO_YEARS.search(s) and not SOFT.search(s) for s in lines):
+        return False, "needs two or more years completed", 0
     graduate = [s for s in lines if len(s) < 600 and GRADUATE.search(s) and ENROLLED.search(s) and not SOFT.search(s) and not s.endswith("?")]
     if graduate and not any(UNDERGRAD.search(s) for s in lines):
         return False, "graduate degree only", 0
