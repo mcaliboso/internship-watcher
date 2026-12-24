@@ -12,7 +12,8 @@ Checks for new software, data, AI, ML and hardware internships about every 5 min
 2. **GitHub:** create a new empty **public** repository. Public repositories get free Actions minutes. This often a schedule would use up a private repository's allowance.
 3. **Push** this folder to it. `.env` is ignored and must stay out of the repository.
 4. **Secret:** in Settings > Secrets and variables > Actions, add a repository secret named `NTFY_TOPIC` with the same topic.
-5. **Test:** in Actions > Watch for internships > Run workflow, tick the test box and run it. Your phone should buzz. The schedule then runs by itself.
+5. **Test:** in Actions > Watch for internships > Run workflow, tick the test box and run it. Your phone should buzz.
+6. **Run it every 5 minutes:** GitHub's own schedule never started in this repo, so a free [cron-job.org](https://cron-job.org) job starts each check. It sends a POST to `https://api.github.com/repos/<owner>/internship-watcher/actions/workflows/watch.yml/dispatches` with the body `{"ref":"main"}` and the headers `Content-Type: application/json` and `Authorization: Bearer <token>`. The token is a fine-grained GitHub token limited to this repo, with Actions set to read and write. Replace it before it expires.
 
 If the logs show `notification failed (429)`, ntfy is limiting GitHub's shared addresses. Unsent alerts retry on the next check. To avoid it, create a free ntfy account and add its access token as a secret named `NTFY_TOKEN`.
 
@@ -36,6 +37,6 @@ When the secret `GRADUATION_YEAR` is set, each new posting's description is read
 
 ## Good to know
 
-- GitHub can delay or skip scheduled runs when it is busy, so some checks will be late.
+- Checks stop if the cron-job.org job is switched off or its GitHub token expires.
 - `state.json` is the list of postings already seen. Do not delete it unless you want a silent restart.
 - Run tests with `python -m unittest tests/test_watcher.py`. Preview matches with `python watcher.py --dry-run`.
