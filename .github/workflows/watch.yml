@@ -1,0 +1,46 @@
+name: Watch for internships
+
+on:
+  schedule:
+    - cron: "3-58/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Only send a test notification
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Send test notification
+        if: ${{ inputs.test }}
+        run: python3 watcher.py --test
+      - name: Check for new internships
+        if: ${{ !inputs.test && env.NTFY_TOPIC != '' }}  # idle until the secret is added
+        run: python3 -u watcher.py
+      - name: Save progress
+        if: ${{ !cancelled() && !inputs.test }}
+        run: |
+          git add state.json || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Update seen postings"
+          git pull -q --rebase
+          git push -q

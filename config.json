@@ -1,0 +1,24 @@
+{
+  "us_only": false,
+  "extra_locations": [],
+  "role_keywords": [
+    "software", "swe", "sde", "developer", "programmer", "web development",
+    "backend", "back-end", "back end", "frontend", "front-end", "front end",
+    "full stack", "full-stack", "fullstack", "ios", "android", "mobile engineer", "mobile engineering",
+    "infrastructure engineer", "infrastructure engineering", "platform engineer", "platform engineering",
+    "devops", "sre", "site reliability", "cloud engineer", "cloud engineering", "security engineer",
+    "security engineering", "cybersecurity", "forward deployed", "computer science",
+    "machine learning", "ml", "ai", "ai/ml", "artificial intelligence", "deep learning", "llm", "nlp",
+    "computer vision", "reinforcement learning", "research engineer", "research scientist", "applied scientist",
+    "data", "analytics"
+  ],
+  "exclude_keywords": [
+    "data center", "data centre", "data entry", "sales", "marketing", "recruiting", "recruiter",
+    "talent acquisition", "legal", "accounting", "human resources"
+  ],
+  "feed_categories": [
+    "Software", "Software Engineering", "AI/ML/Data", "Data Science, AI & Machine Learning"
+  ],
+  "extra_boards": [],
+  "max_alerts_per_check": 15
+}
