@@ -30,6 +30,10 @@ If the logs show `notification failed (429)`, ntfy is limiting GitHub's shared a
 
 After a settings change, the first check records everything already open without alerting.
 
+## Eligibility check
+
+When the secret `GRADUATION_YEAR` is set, each new posting's description is read before alerting. It is skipped only when it clearly requires an earlier graduation date, junior or senior standing, or a graduate degree. Each alert says what was found, and matches that suit early students arrive at the highest priority with a star. Remove the secret to turn the check off. Skipped postings are listed in the run logs.
+
 ## Good to know
 
 - GitHub can delay or skip scheduled runs when it is busy, so some checks will be late.

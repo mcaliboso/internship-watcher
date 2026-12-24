@@ -24,6 +24,7 @@ jobs:
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+      GRADUATION_YEAR: ${{ secrets.GRADUATION_YEAR }}
     steps:
       - uses: actions/checkout@v4
         with:

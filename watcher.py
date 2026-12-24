@@ -19,6 +19,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import parse_qsl, quote, urlencode, urlsplit
 
+import fit
+
 ROOT = Path(__file__).resolve().parent
 STATE_FILE = ROOT / "state.json"
 DAY = 86400
@@ -166,10 +168,10 @@ class Filters:
 
 # ---------- sources ----------
 
-def make_job(source, company, title, url, locations, is_intern=False, category=None):
+def make_job(source, company, title, url, locations, is_intern=False, category=None, degrees=None, text=None):
     return {"source": source, "company": company.strip(), "title": title.strip(), "url": url,
             "locations": [x.strip() for x in locations if x and x.strip()],
-            "is_intern": is_intern, "category": category}
+            "is_intern": is_intern, "category": category, "degrees": degrees, "text": text}
 
 
 def read_feed(name):
@@ -180,7 +182,7 @@ def read_feed(name):
         if not url or age > 400 * DAY:
             continue
         job = make_job(name, x["company_name"], x["title"], url, x.get("locations") or [],
-                       category=x.get("category"))
+                       category=x.get("category"), degrees=x.get("degrees"))
         board = board_from_url(url)
         if board:
             boards.setdefault(board, (job["company"], []))[1].append(job)
@@ -201,11 +203,13 @@ def read_board(board, company):
             c = j.get("categories") or {}
             out.append(make_job(board, company, j["text"], j["hostedUrl"],
                                 c.get("allLocations") or [c.get("location")],
-                                is_intern=bool(INTERN.search(c.get("commitment") or ""))))
+                                is_intern=bool(INTERN.search(c.get("commitment") or "")),
+                                text="\n".join([j.get("description") or "", j.get("additional") or ""] + [
+                                    f"{x.get('text')}\n{x.get('content')}" for x in j.get("lists") or []])))
         return out
     return [make_job(board, company, j["title"], j["jobUrl"],
                      [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations") or []],
-                     is_intern=j.get("employmentType") == "Intern")
+                     is_intern=j.get("employmentType") == "Intern", text=j.get("descriptionHtml"))
             for j in data["jobs"] if j.get("isListed", True)]
 
 
@@ -240,7 +244,10 @@ def send_alerts(groups, limit):
     for g in single:
         job, places = g[0], list(dict.fromkeys(p for j in g for p in j["locations"]))
         where = "; ".join(places[:4]) + (f" +{len(places) - 4} more" if len(places) > 4 else "")
-        if not notify(f"{job['company']}: {job['title']}", where or "Location not listed", job["url"]):
+        note, priority = job.get("fit") or ("", 4)
+        message = (where or "Location not listed") + (f"\n{note}" if note else "")
+        if not notify(f"{job['company']}: {job['title']}", message, job["url"],
+                      tags="star" if priority == 5 else "briefcase", priority=priority):
             return sent
         sent.append(g)
     rest = groups[len(single):]
@@ -257,6 +264,24 @@ def send_alerts(groups, limit):
             sent += rest[:n]
             rest, lines = rest[n:], lines[n:]
     return sent
+
+
+# ---------- eligibility ----------
+
+def judge(group, graduation_year):
+    """Attach a fit note to the group; return a reason when it should be skipped."""
+    reason = None
+    for job in group[:3]:  # the same role in several places usually shares its requirements
+        board = job["source"] if ":" in job["source"] else board_from_url(job["url"])
+        text = fit.read_posting(dict(job, board=board))
+        fits, note, priority = fit.assess(job["title"], text, graduation_year, job["degrees"])
+        if fits:
+            job["fit"] = (note, priority)
+            group.remove(job)
+            group.insert(0, job)
+            return None
+        reason = note
+    return reason
 
 
 # ---------- main ----------
@@ -338,11 +363,25 @@ def check(cfg, state, dry_run=False):
     # Prefer the employer's own link over an aggregator's when both turn up together.
     groups = [sorted(g, key=lambda j: j["source"] in FEEDS) for g in groups.values()]
 
-    print(f"{len(todo)} boards polled ({failures} failed), {len(seen)} known, {len(groups)} new")
+    skipped = []
+    grad = os.environ.get("GRADUATION_YEAR", "").strip()
+    if grad and groups:
+        with ThreadPoolExecutor(WORKERS) as pool:
+            reasons = list(pool.map(lambda g: judge(g, int(grad)), groups))
+        skipped = [(g, why) for g, why in zip(groups, reasons) if why]
+        groups = [g for g, why in zip(groups, reasons) if not why]
+        groups.sort(key=lambda g: -g[0]["fit"][1])  # best matches get their own alert first
+
+    print(f"{len(todo)} boards polled ({failures} failed), {len(seen)} known, {len(groups)} new, {len(skipped)} skipped")
     for g in groups:
         print(f"NEW {g[0]['company']} | {g[0]['title']} | {'; '.join(g[0]['locations'])} | {g[0]['url']}")
+    for g, why in skipped:
+        print(f"SKIP {why} | {g[0]['company']} | {g[0]['title']} | {g[0]['url']}")
     if dry_run:
         return
+    for g, _ in skipped:
+        for job in g:
+            remember(job)
     sent = send_alerts(groups, cfg["max_alerts_per_check"]) if groups else []
     for g in sent:
         for job in g:
