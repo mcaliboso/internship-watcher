@@ -6552,6 +6552,10 @@
 "simplify",
 1798043473
 ],
+"metropolitanfamilyservices|businessintelligenceinterninformationsystemsdepartment": [
+"simplify",
+1798198822
+],
 "metropolitantransportationauthority|ridershipanalysismodelingintern": [
 "simplify",
 1798129773
@@ -8492,6 +8496,14 @@
 "ashby:standinsurance",
 1798043473
 ],
+"stanforduniversity|cryogenicelectronicsintern": [
+"simplify",
+1798198822
+],
+"stanforduniversity|researchinenergyofcomputinginaiscientificapplicationsintern": [
+"simplify",
+1798198822
+],
 "starfishspace|electricalengineeringintern": [
 "ashby:starfish-space-inc",
 1798130708
@@ -9510,6 +9522,7 @@
 "13635aa3-4b1a-4f1e-bed4-4669034dd82b": 1798043473,
 "1363a714-0195-4620-9fbd-bbf2e4fdf9ae": 1798130708,
 "15020e6e-be1c-4455-95a3-aa798474cec4": 1798043473,
+"15c3e95c-3b21-790a-16f3-df13fbde06e5": 1798198822,
 "15c935f7-bdd3-4a58-aa6d-3686e85f8b24": 1798043473,
 "16336213-1880-482f-87d0-b15fa4141047": 1798130708,
 "16c75d81-08af-4d95-8dfe-15fc0516b57a": 1798043473,
@@ -9948,6 +9961,8 @@
 "careers.pnnl.gov/jobs/16190?icims=1&lang=en-us": 1798043473,
 "careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700?ats=successfactors": 1798043473,
 "careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100?ats=successfactors": 1798043473,
+"careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201974": 1798198822,
+"careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053": 1798198822,
 "cb1e91f1-71a3-40a6-ae1e-72421847e81a": 1798043473,
 "cb3559f0-2514-45f1-8d36-a11fa1dded0c": 1798043473,
 "cbd31c94-5a83-4d1e-8252-de67a5e594ed": 1798043473,
