@@ -4445,6 +4445,10 @@
 "greenhouse:atoms",
 1798043473
 ],
+"autodesk|researcherintern": [
+"simplify",
+1798229119
+],
 "axon|2027uselectricalengineeringinternship": [
 "greenhouse:axontalentcommunity",
 1798130708
@@ -4580,6 +4584,10 @@
 "bessemertrust|softwareengineerintern": [
 "simplify",
 1798043473
+],
+"betanxt|productengineeringintern": [
+"simplify",
+1798229119
 ],
 "betatechnologies|electricalbatterypropulsionsystemsinternshipssummer2027": [
 "greenhouse:summer2027",
@@ -5197,6 +5205,10 @@
 "greenhouse:doordashusa",
 1798043473
 ],
+"drivemedical|softwareengineer1intern": [
+"simplify",
+1798229119
+],
 "droydrobotics|machinelearningintern": [
 "ashby:droyd",
 1798043473
@@ -5597,6 +5609,18 @@
 "ashby:first-resonance",
 1798043473
 ],
+"firstsolar|datascienceinterndevicecharacterization": [
+"simplify",
+1798229119
+],
+"firstsolar|productstrategyaiintern": [
+"simplify",
+1798229119
+],
+"firstsolar|softwareengineerintern": [
+"simplify",
+1798229119
+],
 "fiveringscapital|summerintern2027softwaredeveloper": [
 "greenhouse:fiveringsllc",
 1798043473
@@ -5741,6 +5765,10 @@
 "ashby:georgian",
 1798043473
 ],
+"glenmede|automationandaicoop": [
+"simplify",
+1798229119
+],
 "globalpartners|dataengineerintern": [
 "vansh",
 1798043473
@@ -5881,6 +5909,10 @@
 "vansh",
 1798043473
 ],
+"harmonic|softwareengineerintern": [
+"simplify",
+1798229119
+],
 "hasbro|2027summeritsoftwareinternships": [
 "greenhouse:hasbro",
 1798130708
@@ -5980,6 +6012,10 @@
 "hextechnologies|aiengineerintern": [
 "ashby:hex",
 1798043473
+],
+"hiddenlevel|fullstacksoftwareengineerinternsummer2027": [
+"simplify",
+1798229119
 ],
 "hitachi|industrialvlmknowledgeaiintern": [
 "simplify",
@@ -6381,6 +6417,10 @@
 "greenhouse:studentinternships",
 1798043473
 ],
+"itcholdings|gisintern": [
+"simplify",
+1798229119
+],
 "jonassoftware|aisoftwareengineerintern": [
 "simplify",
 1798043473
@@ -6589,13 +6629,77 @@
 "vansh",
 1798043473
 ],
+"lockheedmartin|aisoftwareengineerinternenterprisebusinessservices": [
+"simplify",
+1798229119
+],
+"lockheedmartin|computervisionsummerinternspace": [
+"simplify",
+1798229119
+],
 "lockheedmartin|cybersoftwareengineerintern": [
 "vansh",
 1798129773
 ],
+"lockheedmartin|cybersoftwareengineerinternspace": [
+"simplify",
+1798229119
+],
+"lockheedmartin|dataengineerinternenterprisebusinessservices": [
+"simplify",
+1798229119
+],
+"lockheedmartin|electricalengineerinternelectronicsrmsmanufacturing": [
+"simplify",
+1798229119
+],
+"lockheedmartin|engineeringinternrmscore": [
+"simplify",
+1798229119
+],
+"lockheedmartin|fpgadesignorverificationintern": [
+"simplify",
+1798229119
+],
+"lockheedmartin|informationtechnologyhealthdigitalsolutionsaiinternenterprisebusinessservices": [
+"simplify",
+1798229119
+],
+"lockheedmartin|researchengineerinterntechnicaladvancedtechnologylabs": [
+"simplify",
+1798229119
+],
+"lockheedmartin|softwareengineerintern": [
+"simplify",
+1798229119
+],
 "lockheedmartin|softwareengineerinterncyber": [
 "vansh",
 1798043473
+],
+"lockheedmartin|softwareengineerinternrmscore": [
+"simplify",
+1798229119
+],
+"lockheedmartin|softwareengineerinternsimulationrmscore": [
+"simplify",
+1798229119
+],
+"lockheedmartin|softwareengineerinternspace": [
+"simplify",
+1798229119
+],
+"lockheedmartin|softwareengineerinterntechnicalspace": [
+"simplify",
+1798229119
+],
+"lockheedmartin|softwareinterntechnicalrmssikorskycore": [
+"simplify",
+1798229119
+],
+"losangelescapital|businesssystemsengineeringintern": [
+"simplify",
+1798229119
 ],
 "lozier|enterpriseanalyticsintern": [
 "simplify",
@@ -6660,6 +6764,10 @@
 "macom|linearphotonicssoftwareengineeringintern": [
 "vansh",
 1798129773
+],
+"mapei|analyticsspecialistintern": [
+"simplify",
+1798229119
 ],
 "marmonholdings|dataengineeringcoop": [
 "vansh",
@@ -7073,6 +7181,10 @@
 "vansh",
 1798129773
 ],
+"newyorklifeinsurancecompany|ibmideveloperintern": [
+"simplify",
+1798229119
+],
 "nexuscognitivetechnologies|dataengineeringintern": [
 "ashby:nexus-cognitive",
 1798043473
@@ -7153,6 +7265,10 @@
 "ashby:nooks",
 1798043473
 ],
+"northropgrummanfederalcreditunion|dataanalystintern": [
+"simplify",
+1798229119
+],
 "northropgrumman|embeddedsoftwareengineerintern": [
 "vansh",
 1798043473
@@ -7196,6 +7312,18 @@
 "nuro|scenarioreconstructionintern": [
 "simplify",
 1798043473
+],
+"oceaneering|croboticsalgorithmdeveloperintern": [
+"simplify",
+1798229119
+],
+"oceaneering|csoftwareintern": [
+"simplify",
+1798229119
+],
+"oceaneering|softwareengineerintern": [
+"simplify",
+1798229119
 ],
 "oceanx|dataaiintern": [
 "greenhouse:oceanx",
@@ -9001,6 +9129,10 @@
 "simplify",
 1798043473
 ],
+"tenethealthcare|dataengineerintern": [
+"simplify",
+1798229119
+],
 "tenstorrent|aisoftwareinterncanada": [
 "greenhouse:tenstorrentuniversity",
 1798043473
@@ -9778,6 +9910,7 @@
 "01c03769-b8eb-46c1-b668-469832b99c51": 1798130708,
 "0246a3d2-2a48-4bcd-9726-876322867986": 1798043473,
 "02e33109-08c5-4db7-8881-67294c172584": 1798130708,
+"030385b6-b9d3-4793-bd14-f4571196a104": 1798229119,
 "043a9454-7fb3-47a2-8a46-c272d8948016": 1798043473,
 "046d2458-3f89-4745-ab71-1f9936788fd4": 1798043473,
 "048ca8da-bfb9-4454-8147-ac9497629634": 1798043473,
@@ -9842,6 +9975,7 @@
 "1f92ceaf-9471-4089-b52a-1e0abba4054c": 1798043473,
 "1ffe3e63-2163-447e-a8b0-1fff8b87e0ca": 1798043473,
 "210a7893-d9e1-4f75-9efb-cbe7879ed018": 1798043473,
+"21b5e71b-5e64-4d33-b8de-26ea145e664a": 1798229119,
 "220a440e-5298-4450-a00d-a4fb6391c1d6": 1798043473,
 "2268adcb-a0f6-4e12-a206-8f99e048486d": 1798043473,
 "2282be30-b1b5-41d5-b0b3-d72215338639": 1798043473,
@@ -9938,6 +10072,7 @@
 "489116f1-7611-4c12-949e-b03bfc36b333": 1798043473,
 "49c2c8a6-7016-4c54-895e-9a3a4a060a74": 1798130708,
 "4a6abfed-56c9-49ea-9e06-27b0bdddd0ab": 1798043473,
+"4b4de8fd-ec2b-4b8c-b39d-cc22c7092625": 1798229119,
 "4c5261a3-56a0-4867-9d86-1673f2d804c2": 1798043473,
 "4cac9569-cc90-4dcd-96b8-d9777c35c943": 1798130708,
 "4d3afb75-c653-4064-94c8-3c12b2259363": 1798043473,
@@ -10073,6 +10208,7 @@
 "8e3653a1-c168-4926-ac21-9f2c6e2d7074": 1798043473,
 "8e5758b7-6945-4c22-9f89-3d029ca9716f": 1798043473,
 "8e64dc7f-e925-4361-86d5-b01ee518c987": 1798043473,
+"8e7c0471-4b45-4132-9e60-463dce9b7d77": 1798229119,
 "8eb71502-4374-45aa-82fa-2b62a42cd8e9": 1798130708,
 "8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2": 1798194917,
 "8fdce1f7-a1df-4e64-8f10-c78771a399da": 1798130708,
@@ -10080,6 +10216,7 @@
 "9079d1ba-a35a-4e4b-9b07-820e85d921b9": 1798043473,
 "91369822-84d7-4d24-b2e8-287201f00acd": 1798130708,
 "913a3ccc-03cb-4431-b069-0a351b5eabb8": 1798129773,
+"91a10898-d8ce-4d8a-8e43-34624df15cff": 1798229119,
 "91fd5274-3b6b-43cf-b366-9f6dc2ae5977": 1798043473,
 "9233d3f9-83d2-4967-ad97-176c11e16696": 1798043473,
 "9361af41-d1e4-4b27-be37-683685bf48dc": 1798043473,
@@ -10186,6 +10323,7 @@
 "arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2": 1798043473,
 "asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586": 1798043473,
 "asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361": 1798043473,
+"autodesk.eightfold.ai/careers/job/1443154034919": 1798229119,
 "avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620": 1798043473,
 "avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626": 1798043473,
 "b0e24f83-6e4d-492d-9d6a-bc0fea197d6a": 1798213222,
@@ -10303,6 +10441,7 @@
 "careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053": 1798198822,
 "cb1e91f1-71a3-40a6-ae1e-72421847e81a": 1798043473,
 "cb3559f0-2514-45f1-8d36-a11fa1dded0c": 1798043473,
+"cbabd1ae-568b-4f70-933b-3f462f76c1b5": 1798229119,
 "cbd31c94-5a83-4d1e-8252-de67a5e594ed": 1798043473,
 "ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c": 1798130708,
 "cd64bcd4-50bb-4aeb-a135-4e0487ffd312": 1798043473,
@@ -10381,6 +10520,9 @@
 "eb496d6a-a960-43d3-a09b-e3843052f54e": 1798043473,
 "eb8e8b58-394b-43f0-b9bd-4f1407d9aa17": 1798043473,
 "ebad3d70-496d-4e81-a790-8674b0e9d147": 1798043473,
+"ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514": 1798229119,
+"ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713": 1798229119,
+"ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988": 1798229119,
 "ec23e694-6716-450d-bfbb-276ca8da3d1c": 1798043473,
 "ec44a794-9622-444e-a789-491fa12726dd": 1798043473,
 "edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038": 1798043473,
@@ -10397,10 +10539,12 @@
 "edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068": 1798043473,
 "edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069": 1798043473,
 "edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079": 1798043473,
+"edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223": 1798229119,
 "eebfb0d2-b4d7-407b-941e-51f53f5412ec": 1798043473,
 "ef35c537-b864-479f-9dbe-b30429ac7704": 1798043473,
 "ef725594-42dd-4f0d-ba8e-df8179dbc6cb": 1798043473,
 "efab6ffb-9658-47f7-8b5f-a295c55957d3": 1798043473,
+"egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188": 1798229119,
 "egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155": 1798043473,
 "egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288": 1798043473,
 "egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061": 1798043473,
@@ -10411,6 +10555,7 @@
 "energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics---UNB_JR_2610003377-1": 1798147735,
 "energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1": 1798147735,
 "energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1": 1798147735,
+"eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291": 1798229119,
 "ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274": 1798043473,
 "explore.jobs.netflix.net/careers/job/790320138886": 1798043473,
 "explore.jobs.netflix.net/careers/job/790320171999": 1798043473,
@@ -10438,6 +10583,10 @@
 "f7640ed7-29f8-4907-9406-d531c2965ffa": 1798213222,
 "f77dc3af-ef44-4e98-bdfe-3b93cfdd2f8c": 1798043473,
 "f8c9ed26-4574-4ad2-954b-b7f5ec365495": 1798043473,
+"fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868": 1798229119,
+"fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352": 1798229119,
+"fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161": 1798229119,
+"fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166": 1798229119,
 "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383": 1798130708,
 "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732": 1798043473,
 "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891": 1798043473,
@@ -11288,6 +11437,27 @@
 "lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842": 1798129773,
 "leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781": 1798043473,
 "lifeattiktok.com/search/7670281449669790005": 1798043473,
+"lockheedmartin.eightfold.ai/careers/job/996477363194": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477473620": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477642584": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477645419": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477645556": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477783255": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477783263": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996477854794": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478131488": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478257928": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478289395": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478360115": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478360352": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478410895": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478412396": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478497993": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478549532": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478561980": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478698431": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478758564": 1798229119,
+"lockheedmartin.eightfold.ai/careers/job/996478761923": 1798229119,
 "lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420": 1798043473,
 "marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1": 1798130708,
 "marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853": 1798130708,
@@ -11326,6 +11496,7 @@
 "neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582": 1798129773,
 "neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597": 1798129773,
 "neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599": 1798129773,
+"newyorklife.eightfold.ai/careers/job/45406361": 1798229119,
 "ninjaholdings.breezy.hr/p/23a015fea536/apply": 1798043473,
 "ninjaholdings.breezy.hr/p/85be8c78a2ba/apply": 1798043473,
 "nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727": 1798043473,
