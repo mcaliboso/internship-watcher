@@ -3118,6 +3118,10 @@
 "name": "Beta Technologies",
 "seeded": true
 },
+"greenhouse:summer_intern_program": {
+"name": "Endeavour",
+"seeded": true
+},
 "greenhouse:sxinternships": {
 "name": "SoundExchange",
 "seeded": true
@@ -4241,6 +4245,10 @@
 "ashby:armadin",
 1798043473
 ],
+"arrowseniorliving|analyticsintern": [
+"simplify",
+1798283120
+],
 "artefact|dataconsultantinternclcomx": [
 "greenhouse:artefactlinkedin",
 1798043473
@@ -4885,6 +4893,22 @@
 "vansh",
 1798043473
 ],
+"chiesi|aianalystintern": [
+"simplify",
+1798283120
+],
+"chiesi|complianceanalystintern": [
+"simplify",
+1798283120
+],
+"chiesi|datagovernanceintern": [
+"simplify",
+1798283120
+],
+"chiesi|datascienceanalyticsintern": [
+"simplify",
+1798283120
+],
 "chubb|summerinternanalytics": [
 "simplify",
 1798043473
@@ -4992,6 +5016,10 @@
 "constellationspace|machinelearninginternwinterspring": [
 "ashby:constellationspace",
 1798043473
+],
+"constellis|aiengineeringintern": [
+"simplify",
+1798283120
 ],
 "consumerscreditunion|enterprisedatasolutionsintern": [
 "simplify",
@@ -5128,6 +5156,14 @@
 "crestindustries|developerintern": [
 "lever:crestoperations",
 1798043473
+],
+"crh|businessintelligencedataanalyticsintern": [
+"simplify",
+1798283120
+],
+"crh|dataengineeringintern": [
+"simplify",
+1798283120
 ],
 "crusoe|aiappliedresearchphdinternsummer2027": [
 "ashby:crusoe",
@@ -5365,6 +5401,22 @@
 "vansh",
 1798043473
 ],
+"endeavour|2027summerbimvdcaiautomationintern": [
+"greenhouse:summer_intern_program",
+1798283120
+],
+"endeavour|edgedenergy2027summerinfrastructureengineeringintern": [
+"greenhouse:summer_intern_program",
+1798283120
+],
+"endeavour|endeavourinfrastructure2027summerelectricalengineeringintern": [
+"greenhouse:summer_intern_program",
+1798283120
+],
+"endeavour|mechatronicsengineerintern": [
+"greenhouse:summer_intern_program",
+1798283120
+],
 "enfos|softwareengineerinternsummer2027": [
 "greenhouse:enfos",
 1798281619
@@ -5424,6 +5476,14 @@
 "esri|softwareengineeringinternship": [
 "greenhouse:studentprogram",
 1798043473
+],
+"essilorluxottica|businesstransformationanalyticsintern": [
+"simplify",
+1798283120
+],
+"essilorluxottica|claimsoperationsstrategyinnovationintern": [
+"simplify",
+1798283120
 ],
 "etched|chipsimulationsoftwareintern": [
 "ashby:Etched",
@@ -6109,6 +6169,30 @@
 "simplify",
 1798043473
 ],
+"hubbell|engineeringinternaisoftware": [
+"simplify",
+1798283120
+],
+"hubbell|engineeringinternsoftware": [
+"simplify",
+1798283120
+],
+"hubbell|financeinternanalyticsreporting": [
+"simplify",
+1798283120
+],
+"hubbell|financeinternreportingautomation": [
+"simplify",
+1798283120
+],
+"hubbell|financepricingdataanalyticsintern": [
+"simplify",
+1798283120
+],
+"hubbell|operationsinternsapdataanalytics": [
+"simplify",
+1798283120
+],
 "hub|studentprogrammeranalystintern": [
 "simplify",
 1798043473
@@ -6521,6 +6605,10 @@
 "simplify",
 1798043473
 ],
+"kimballinternational|informationtechnologyintegrationengineerintern": [
+"simplify",
+1798283120
+],
 "kippdc|dataanalystintern": [
 "simplify",
 1798129773
@@ -6581,9 +6669,21 @@
 "ashby:kos.ai",
 1798043473
 ],
+"lamresearch|computationalsoftwareengineeringintern": [
+"simplify",
+1798283120
+],
 "lamresearch|computationalsoftwareengineerintern": [
 "simplify",
 1798227319
+],
+"landisgyr|hardwareengineerintern": [
+"simplify",
+1798283120
+],
+"landisgyr|softwareengineeringinterniotdevicedataanalytics": [
+"simplify",
+1798283120
 ],
 "learfield|partnerintelligenceintern": [
 "simplify",
@@ -6741,6 +6841,10 @@
 "simplify",
 1798229119
 ],
+"londoncomputersystems|softwaredevelopmentcoopintern": [
+"simplify",
+1798283120
+],
 "losangelescapital|businesssystemsengineeringintern": [
 "simplify",
 1798229119
@@ -6840,6 +6944,10 @@
 "matic|electricaldesignengineerintern": [
 "ashby:MaticRobots",
 1798130708
+],
+"mativholdings|datascienceandbusinessanalyticsintern": [
+"simplify",
+1798283120
 ],
 "mcgilluniversity|backendresearchassistantintern": [
 "simplify",
@@ -8049,6 +8157,10 @@
 "simplify",
 1798043473
 ],
+"redwire|hardwareengineeringintern": [
+"simplify",
+1798283120
+],
 "redwoodresearch|empiricalresearchintern": [
 "simplify",
 1798043473
@@ -8347,7 +8459,7 @@
 ],
 "ruan|applicationdevelopmentintern": [
 "simplify",
-1798213222
+1798283120
 ],
 "rubrikjobboard|softwareengineeringintern": [
 "vansh",
@@ -8637,9 +8749,17 @@
 "ashby:semgrep",
 1798043473
 ],
+"sephora|aianalystinternmerchandising": [
+"simplify",
+1798283120
+],
 "sephora|appliedaiautomationintern": [
 "vansh",
 1798043473
+],
+"sephora|ecommerceengineerintern": [
+"simplify",
+1798283120
 ],
 "serval|softwareengineerintern": [
 "ashby:serval",
@@ -9113,6 +9233,10 @@
 "simplify",
 1798227319
 ],
+"stlouiscitysc|dataanalystintern": [
+"simplify",
+1798283120
+],
 "stradaeducationfoundation|stradaeducationfoundationinternshipclearoutcomesanddatascienceintern": [
 "lever:stradaeducation",
 1798043473
@@ -9301,6 +9425,10 @@
 "vansh",
 1798043473
 ],
+"teleflex|softwareengineerintern": [
+"simplify",
+1798283120
+],
 "telusdigital|softwareengineeringinterncoopcanadasummer2027": [
 "ashby:telus-digital",
 1798043473
@@ -9428,6 +9556,10 @@
 "tesla|softwareintegrationengineerintern": [
 "simplify",
 1798043473
+],
+"tgs|datascienceinternrt": [
+"simplify",
+1798283120
 ],
 "thealleninstituteforai|researchinternshipaiforscience": [
 "greenhouse:thealleninstitute",
@@ -9741,6 +9873,22 @@
 "greenhouse:usafacts",
 1798043473
 ],
+"valleynationalbank|aidatascienceintern": [
+"simplify",
+1798283120
+],
+"valleynationalbank|consumerdataanalyticsintern": [
+"simplify",
+1798283120
+],
+"valleynationalbank|corporatesocialresponsibilityintern": [
+"simplify",
+1798283120
+],
+"valleynationalbank|dataengineeringintern": [
+"simplify",
+1798283120
+],
 "vallourec|businessdevelopmentdataanalyticsintern": [
 "vansh",
 1798129773
@@ -9912,6 +10060,10 @@
 "whisker|consumerinsightsintern": [
 "simplify",
 1798043473
+],
+"willisre|catastropheanalyticsadvisoryintern": [
+"simplify",
+1798283120
 ],
 "windbornesystems|electricalengineeringinternsourcingmanufacturing": [
 "ashby:windborne-systems",
@@ -10526,6 +10678,7 @@
 "avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626": 1798043473,
 "b0e24f83-6e4d-492d-9d6a-bc0fea197d6a": 1798213222,
 "b142f138-e300-4e84-8aa5-50ed506d288b": 1798043473,
+"b156e713-5801-4c36-bb62-a62f3bc9844f": 1798283120,
 "b216d68c-48b0-4fa5-8f1e-9e0375b993e1": 1798043473,
 "b229baac-494b-4a0d-9a13-2e38806e06f3": 1798043473,
 "b2615794-a2c1-4224-9d95-46a890f2a125": 1798043473,
@@ -10594,8 +10747,20 @@
 "careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600?ats=successfactors": 1798043473,
 "careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700?ats=successfactors": 1798043473,
 "careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733?ats=successfactors": 1798043473,
+"careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757?ats=successfactors": 1798283120,
+"careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157?ats=successfactors": 1798283120,
+"careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857?ats=successfactors": 1798283120,
+"careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957?ats=successfactors": 1798283120,
 "careers.dominionenergy.com/job/RICHMOND-Intern-Data-Platform-Engineering-VA-23219/1459688000?ats=successfactors": 1798043473,
+"careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833?ats=successfactors": 1798283120,
+"careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533?ats=successfactors": 1798283120,
 "careers.honda.com/us/en/job/13758": 1798043473,
+"careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000?ats=successfactors": 1798283120,
+"careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200?ats=successfactors": 1798283120,
+"careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700?ats=successfactors": 1798283120,
+"careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200?ats=successfactors": 1798283120,
+"careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200?ats=successfactors": 1798283120,
+"careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600?ats=successfactors": 1798283120,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=128497": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=128790": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=128797": 1798214717,
@@ -10631,6 +10796,8 @@
 "careers.ibm.com/en_US/careers/JobDetail?jobId=137214": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=138632": 1798214717,
 "careers.itw.com/global/en/job/JR11781": 1798043473,
+"careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833?ats=successfactors": 1798283120,
+"careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333?ats=successfactors": 1798283120,
 "careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100?ats=successfactors": 1798281619,
 "careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900?ats=successfactors": 1798281619,
 "careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300?ats=successfactors": 1798281619,
@@ -10653,6 +10820,7 @@
 "careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000?ats=successfactors": 1798281619,
 "careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600?ats=successfactors": 1798281619,
 "careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600?ats=successfactors": 1798281619,
+"careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400?ats=successfactors": 1798283120,
 "careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us": 1798043473,
 "careers.pnnl.gov/jobs/16190?icims=1&lang=en-us": 1798043473,
 "careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700?ats=successfactors": 1798281619,
@@ -10662,6 +10830,8 @@
 "careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800?ats=successfactors": 1798281619,
 "careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000?ats=successfactors": 1798281619,
 "careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300?ats=successfactors": 1798281619,
+"careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500?ats=successfactors": 1798283120,
+"careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855?ats=successfactors": 1798283120,
 "careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100?ats=successfactors": 1798043473,
 "careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655?ats=successfactors": 1798281619,
 "careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455?ats=successfactors": 1798281619,
@@ -10873,6 +11043,7 @@
 "gh:4465068009": 1798130708,
 "gh:4466334009": 1798043473,
 "gh:4467369009": 1798130708,
+"gh:4469006009": 1798283120,
 "gh:4469165009": 1798281619,
 "gh:4469543009": 1798130708,
 "gh:4469598009": 1798130708,
@@ -10884,6 +11055,7 @@
 "gh:4486674009": 1798043473,
 "gh:4504499009": 1798043473,
 "gh:4504702009": 1798043473,
+"gh:4505575009": 1798283120,
 "gh:4505668009": 1798043473,
 "gh:4505719009": 1798130708,
 "gh:4507789009": 1798043473,
@@ -10892,6 +11064,8 @@
 "gh:4531456009": 1798043473,
 "gh:4532708009": 1798043473,
 "gh:4533268009": 1798130708,
+"gh:4534389009": 1798283120,
+"gh:4534432009": 1798283120,
 "gh:4535630009": 1798043473,
 "gh:4541145009": 1798043473,
 "gh:4547269009": 1798281619,
@@ -11641,10 +11815,13 @@
 "jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533?ats=successfactors": 1798043473,
 "jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833?ats=successfactors": 1798043473,
 "jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633?ats=successfactors": 1798043473,
+"jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333?ats=successfactors": 1798283120,
+"jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133?ats=successfactors": 1798283120,
 "jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876": 1798043473,
 "jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878": 1798043473,
 "jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780": 1798043473,
 "jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600?ats=successfactors": 1798043473,
+"jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false": 1798283120,
 "jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false": 1798043473,
 "jobs.jobvite.com/mahealthcare/job/oxadBfwf?nl=1&nl=1&fr=false": 1798043473,
 "jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false": 1798129773,
@@ -11662,6 +11839,9 @@
 "jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833?ats=successfactors": 1798043473,
 "jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933?ats=successfactors": 1798129773,
 "jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300?ats=successfactors": 1798147735,
+"jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855?ats=successfactors": 1798283120,
+"jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455?ats=successfactors": 1798283120,
+"jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355?ats=successfactors": 1798283120,
 "jobs.smartrecruiters.com/AECOM2/744000167898229": 1798043473,
 "jobs.smartrecruiters.com/AbbVie/3743990017553036": 1798043473,
 "jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129": 1798043473,
@@ -11732,11 +11912,13 @@
 "myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506": 1798213222,
 "myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400": 1798213222,
 "myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800": 1798213222,
+"myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506": 1798283120,
 "myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106": 1798216519,
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406": 1798214717,
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106": 1798214717,
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906": 1798214717,
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001228579406": 1798214717,
+"myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006": 1798283120,
 "myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406": 1798214717,
 "myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306": 1798213222,
 "myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900": 1798214717,
@@ -11744,6 +11926,10 @@
 "myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206": 1798227319,
 "myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300": 1798227319,
 "myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200": 1798227319,
+"myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000": 1798283120,
+"myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243963200": 1798283120,
+"myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244033300": 1798283120,
+"myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244242606": 1798283120,
 "ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242": 1798043473,
 "neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582": 1798129773,
 "neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597": 1798129773,
@@ -11752,6 +11938,7 @@
 "ninjaholdings.breezy.hr/p/23a015fea536/apply": 1798043473,
 "ninjaholdings.breezy.hr/p/85be8c78a2ba/apply": 1798043473,
 "nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727": 1798043473,
+"opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800?ats=successfactors": 1798283120,
 "oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266": 1798043473,
 "pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117": 1798043473,
 "plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782": 1798211118,
@@ -11772,6 +11959,8 @@
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4754187": 1798129773,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37": 1798281619,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839ea2397fdc01a276a0af431c6e": 1798283120,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800": 1798283120,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934": 1798256419,
 "regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650": 1798043473,
@@ -11786,6 +11975,7 @@
 "roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1": 1798043473,
 "roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333": 1798043473,
 "roche.wd3.myworkdayjobs.com/roche-ext/job/Branchburg/XMLNAME-2027-Summer-Intern---North-America-Data-Support_202612-131848": 1798043473,
+"ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124": 1798283120,
 "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2": 1798043473,
 "salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1": 1798043473,
 "santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833": 1798043473,
@@ -11859,6 +12049,7 @@
 "velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77": 1798043473,
 "vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213": 1798043473,
 "viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457": 1798129773,
+"willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309": 1798283120,
 "www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578": 1798043473,
 "www.metacareers.com/jobs/1019098644606906": 1798043473,
 "www.metacareers.com/jobs/1559676779328422": 1798043473,
