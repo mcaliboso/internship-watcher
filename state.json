@@ -2125,6 +2125,10 @@
 "name": "Efficient Computer",
 "seeded": true
 },
+"greenhouse:eginterns": {
+"name": "E-gineering",
+"seeded": true
+},
 "greenhouse:elementbiosciences": {
 "name": "Element Biosciences",
 "seeded": true
@@ -5369,6 +5373,10 @@
 "vansh",
 1798043473
 ],
+"egineering|summer2027softwaredevelopmentintern": [
+"greenhouse:eginterns",
+1798287021
+],
 "eink|epaperdisplaycoop": [
 "simplify",
 1798043473
@@ -6569,6 +6577,10 @@
 "vansh",
 1798043473
 ],
+"ipgphotonics|dataqualityanalystcoopintern": [
+"simplify",
+1798287021
+],
 "isonewengland|studentinternshipaiassistedmodelingofenergystorage": [
 "greenhouse:studentinternships",
 1798043473
@@ -7385,6 +7397,10 @@
 "greenhouse:muonspace",
 1798043473
 ],
+"nationalbasketballplayersassociation|dataanalyticsintern": [
+"simplify",
+1798287021
+],
 "nationallaboratoryoftherockies|graduateinternquantumcomputingemulationforoptimization": [
 "simplify",
 1798043473
@@ -7500,6 +7516,14 @@
 "newyorklifeinsurancecompany|ibmideveloperintern": [
 "simplify",
 1798229119
+],
+"newyorkpowerauthority|aiengineerintern": [
+"simplify",
+1798287021
+],
+"newyorkpowerauthority|datamanagementintern": [
+"simplify",
+1798287021
 ],
 "nexuscognitivetechnologies|dataengineeringintern": [
 "ashby:nexus-cognitive",
@@ -7733,6 +7757,10 @@
 "simplify",
 1798043473
 ],
+"padnos|businessanalystintern": [
+"simplify",
+1798287021
+],
 "palantir|forwarddeployedsoftwareengineerinternship": [
 "lever:palantir",
 1798043473
@@ -7808,6 +7836,10 @@
 "palantir|yearatpalantirsoftwareengineerinternship": [
 "lever:palantir",
 1798043473
+],
+"palomarproducts|hardwareengineeringintern": [
+"simplify",
+1798287021
 ],
 "panasonicholdings|dataanalyticsandaiinterncloudapplications": [
 "vansh",
@@ -8677,6 +8709,14 @@
 "simplify",
 1798043473
 ],
+"sargentlundy|aiautomationintern": [
+"simplify",
+1798287021
+],
+"sargentlundy|softwareengineerinternsummer2027": [
+"simplify",
+1798287021
+],
 "saronic|electricalengineerinternsummer2027": [
 "ashby:saronic",
 1798130708
@@ -8704,6 +8744,10 @@
 "scaleai|softwareengineeringinternsummer2027": [
 "greenhouse:scaleai",
 1798043473
+],
+"schaeffler|pricingcoop": [
+"simplify",
+1798287021
 ],
 "schneiderelectric|aimlengineerphdintern": [
 "simplify",
@@ -9197,6 +9241,10 @@
 "simplify",
 1798214717
 ],
+"southwire|senioranalystinternqualitydatasystems": [
+"simplify",
+1798287021
+],
 "spacex|spring2027siliconengineeringinternshipcoop": [
 "greenhouse:spacex",
 1798130708
@@ -9648,6 +9696,10 @@
 "thedaveytreeexpertcompany|gisintern": [
 "simplify",
 1798284922
+],
+"theenergyauthority|energymarketanalyticsintern": [
+"simplify",
+1798287021
 ],
 "theexplorationcompany|spring2027internshipsoftware": [
 "ashby:the-exploration-company",
@@ -10353,6 +10405,7 @@
 "0916ad59-846f-4635-a68a-276da216a906": 1798130708,
 "09821a51-fbe6-42a7-a566-0d2b5d40fae3": 1798043473,
 "09846827-b931-4a9f-bd64-c3bb8860187b": 1798043473,
+"09dede8a-c0c9-4db8-a7e5-418d9ef9deb1": 1798287021,
 "0a897c21-0df7-40ba-85f2-694bf6678504": 1798043473,
 "0accbf9e-9b09-4733-b495-fb6dce13ba62": 1798130708,
 "0af72d5a-87b7-49a1-b49e-424d28758c9e": 1798130708,
@@ -10903,9 +10956,12 @@
 "careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600?ats=successfactors": 1798281619,
 "careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400?ats=successfactors": 1798283120,
 "careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us": 1798043473,
+"careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900?ats=successfactors": 1798287021,
+"careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800?ats=successfactors": 1798287021,
 "careers.pnnl.gov/jobs/16190?icims=1&lang=en-us": 1798043473,
 "careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700?ats=successfactors": 1798281619,
 "careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700?ats=successfactors": 1798043473,
+"careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600?ats=successfactors": 1798287021,
 "careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300?ats=successfactors": 1798281619,
 "careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500?ats=successfactors": 1798281619,
 "careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800?ats=successfactors": 1798281619,
@@ -10954,6 +11010,7 @@
 "d4184c04-b963-489a-9a0b-91bc57d6267e": 1798043473,
 "d5ade048-5555-4a77-b002-d117254b6e6b": 1798130708,
 "d6a1b110-10ad-4b5e-83a0-88c5fd7bc891": 1798043473,
+"d6e4c144-c430-43ec-afea-c5b61d6b649d": 1798287021,
 "d7fb089c-db8a-4877-a5f3-73a09e67f54b": 1798043473,
 "d8109e92-5156-48e2-879f-c9ea299e971b": 1798043473,
 "d825e285-9a30-45f3-bd33-92658d8565d3": 1798043473,
@@ -11556,6 +11613,7 @@
 "gh:8749918002": 1798043473,
 "gh:8749942002": 1798043473,
 "gh:8749947002": 1798043473,
+"gh:8770427002": 1798287021,
 "gh:8773084002": 1798043473,
 "gh:8773447002": 1798043473,
 "gh:8777760002": 1798043473,
@@ -11905,6 +11963,7 @@
 "jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600?ats=successfactors": 1798284922,
 "jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876": 1798043473,
 "jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878": 1798043473,
+"jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692": 1798287021,
 "jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780": 1798043473,
 "jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600?ats=successfactors": 1798043473,
 "jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000?ats=successfactors": 1798284922,
@@ -11929,6 +11988,7 @@
 "jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833?ats=successfactors": 1798043473,
 "jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933?ats=successfactors": 1798129773,
 "jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300?ats=successfactors": 1798147735,
+"jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833?ats=successfactors": 1798287021,
 "jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855?ats=successfactors": 1798283120,
 "jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455?ats=successfactors": 1798283120,
 "jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355?ats=successfactors": 1798283120,
@@ -12019,6 +12079,7 @@
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106": 1798214717,
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906": 1798214717,
 "myjobs.adp.com/hendrickson/cx/job-details?reqId=5001228579406": 1798214717,
+"myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800": 1798287021,
 "myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006": 1798283120,
 "myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406": 1798214717,
 "myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306": 1798213222,
@@ -12042,6 +12103,7 @@
 "opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800?ats=successfactors": 1798283120,
 "oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266": 1798043473,
 "pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117": 1798043473,
+"palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite": 1798287021,
 "plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782": 1798211118,
 "pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1": 1798043473,
 "proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1": 1798043473,
@@ -12082,6 +12144,9 @@
 "salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2": 1798043473,
 "salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1": 1798043473,
 "santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833": 1798043473,
+"sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986": 1798287021,
+"sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889": 1798287021,
+"sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857": 1798287021,
 "se.jibeapply.com/jobs/149665?icims=1&lang=en-us": 1798043473,
 "se.jibeapply.com/jobs/159201?icims=1&lang=en-us": 1798043473,
 "seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200?ats=successfactors": 1798043473,
