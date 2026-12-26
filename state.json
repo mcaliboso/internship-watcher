@@ -4085,6 +4085,10 @@
 "simplify",
 1798166117
 ],
+"americofinanciallifeandannuity|softwaredevelopmentintern": [
+"simplify",
+1798302917
+],
 "ametek|artificialintelligencecoop": [
 "simplify",
 1798043473
@@ -7817,6 +7821,10 @@
 "ashby:nooks",
 1798043473
 ],
+"northpointdevelopment|softwareengineerintern": [
+"simplify",
+1798302917
+],
 "northropgrummanfederalcreditunion|dataanalystintern": [
 "simplify",
 1798229119
@@ -8572,6 +8580,10 @@
 "revolutionmedicines|rdinformationoperationsinternresearchinformatics": [
 "simplify",
 1798043473
+],
+"revspring|softwarecoop": [
+"simplify",
+1798302917
 ],
 "rhodaai|opticalsensinginternrobotperception": [
 "ashby:rhoda-ai",
@@ -9589,6 +9601,34 @@
 "simplify",
 1798283120
 ],
+"stmicroelectronics|asicdesignverificationinternmixedverificationengineering": [
+"simplify",
+1798302917
+],
+"stmicroelectronics|embeddedsoftwaredevelopmentinternaudiodspplatformembeddedsoftwaredesigndevelopment": [
+"simplify",
+1798302917
+],
+"stmicroelectronics|embeddedsoftwaresensoralgorithminternalgorithmdeveloperengineer": [
+"simplify",
+1798302917
+],
+"stmicroelectronics|embeddedsoftwaresensoralgorithminternalgorithmdevengineer": [
+"simplify",
+1798302917
+],
+"stmicroelectronics|hardwareandsoftwaredesigninternlabvalidationcharacterizationengineering": [
+"simplify",
+1798302917
+],
+"stmicroelectronics|softwarealgorithmembeddedinternalgorithmdeveloperengineer": [
+"simplify",
+1798302917
+],
+"stmicroelectronics|softwarealgorithmembeddedinternalgorithmdevelopmentengineering": [
+"simplify",
+1798302917
+],
 "stradaeducationfoundation|stradaeducationfoundationinternshipclearoutcomesanddatascienceintern": [
 "lever:stradaeducation",
 1798043473
@@ -9916,6 +9956,14 @@
 "tesla|softwareintegrationengineerintern": [
 "simplify",
 1798043473
+],
+"tetramem|digitalhardwareintern": [
+"simplify",
+1798302917
+],
+"tetramem|hardwareanalogintern": [
+"simplify",
+1798302917
 ],
 "tgs|datascienceinternrt": [
 "simplify",
@@ -10723,6 +10771,7 @@
 "24561868-f075-4edf-a991-59ff0174e92a": 1798043473,
 "247051e6-340d-475e-bf45-a710f339dcf4": 1798043473,
 "24c69367-3dfe-428e-98e6-0a6bf94a00e1": 1798043473,
+"24e6e7ca-480f-1c3f-9155-9be186ad16d1": 1798302917,
 "2615a3dd-3aa5-47ba-9a80-f7725d698200": 1798043473,
 "262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa": 1798043473,
 "26ae2e7c-2a11-453f-a661-96431051a939": 1798043473,
@@ -10894,6 +10943,8 @@
 "6c56e236-888e-423d-9f68-764bd9a4742d": 1798130708,
 "6c83323b-1d45-4da2-aa14-962dfaab5ce6": 1798129773,
 "6c9002a1-6ed1-42b7-829c-5ba6661446ac": 1798130708,
+"6e0366f9-460f-0ce8-5e12-11e93d13b466": 1798302917,
+"6f5dc318-050b-f2ae-129e-8cfcfe2cd202": 1798302917,
 "6f60ff79-c902-466a-912c-7ab849ce6424": 1798130708,
 "6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9": 1798043473,
 "6fa2d441-971f-44c4-9a4e-3304ea041cc8": 1798043473,
@@ -10953,6 +11004,7 @@
 "8a5a17ba-e5d8-c75a-018c-127369b6a9ed": 1798299623,
 "8ac1ca93-b14d-4005-b7ae-a530a328a0b7": 1798043473,
 "8b32157b-ab44-4078-85ea-1d8d7b747a20": 1798043473,
+"8b425b51-f476-aba3-c98b-5010c0a61973": 1798302917,
 "8b60e0da-438a-580f-0975-4bb5524bdbcf": 1798299623,
 "8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e": 1798043473,
 "8bfc4116-b0bb-47f8-bca1-7069a37db328": 1798043473,
@@ -12340,6 +12392,7 @@
 "lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842": 1798129773,
 "leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781": 1798043473,
 "lifeattiktok.com/search/7670281449669790005": 1798043473,
+"linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde": 1798302917,
 "linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde": 1798301117,
 "lockheedmartin.eightfold.ai/careers/job/996477363194": 1798229119,
 "lockheedmartin.eightfold.ai/careers/job/996477473620": 1798229119,
@@ -12451,6 +12504,7 @@
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839ea2397fdc01a276a0af431c6e": 1798283120,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9": 1798301117,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800": 1798283120,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526": 1798302917,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934": 1798256419,
 "regalrexnord.wd1.myworkdayjobs.com/careers/job/Lincoln-Missouri-United-States/Information-Technology-Co-Op_R26_06650": 1798043473,
@@ -12516,6 +12570,13 @@
 "spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1": 1798043473,
 "statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460": 1798043473,
 "statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496": 1798043473,
+"stmicroelectronics.eightfold.ai/careers/job/563637171891598": 1798302917,
+"stmicroelectronics.eightfold.ai/careers/job/563637173607734": 1798302917,
+"stmicroelectronics.eightfold.ai/careers/job/563637173661821": 1798302917,
+"stmicroelectronics.eightfold.ai/careers/job/563637173723228": 1798302917,
+"stmicroelectronics.eightfold.ai/careers/job/563637173723238": 1798302917,
+"stmicroelectronics.eightfold.ai/careers/job/563637173723239": 1798302917,
+"stmicroelectronics.eightfold.ai/careers/job/563637173723240": 1798302917,
 "sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313": 1798043473,
 "synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324": 1798043473,
 "synopsys.avature.net/careers/JobDetail/20028": 1798043473,
