@@ -4041,6 +4041,10 @@
 "ashby:allen-control-systems",
 1798043473
 ],
+"alleninstitute|aspiredatainternbrainhealthmappingconnectionsbetweenopenscienceresourcesandprecisionmedicineprogramsinbrainhealth": [
+"simplify",
+1798301117
+],
 "amazon|juniorsoftwaredevelopmentengineerintern": [
 "vansh",
 1798043473
@@ -4529,6 +4533,10 @@
 "greenhouse:bandwidth",
 1798043473
 ],
+"bargedesignsolutions|digitaldataandanalyticsintern": [
+"simplify",
+1798301117
+],
 "barnesthornburg|2027btriseinternshipinformationtechnologydataintern": [
 "ashby:barnes",
 1798043473
@@ -4880,6 +4888,14 @@
 "chartahealth|softwareengineerfdeplatformintern": [
 "ashby:chartahealth",
 1798043473
+],
+"chartwaycreditunion|coredeveloperinterncoredeveloper": [
+"simplify",
+1798301117
+],
+"chartwaycreditunion|dataengineeringintern": [
+"simplify",
+1798301117
 ],
 "chartwayfederalcreditunion|coredeveloperintern": [
 "vansh",
@@ -5249,6 +5265,10 @@
 "greenhouse:dept",
 1798043473
 ],
+"designreadycontrols|softwaredeveloperintern": [
+"simplify",
+1798301117
+],
 "dexmate|researchinternphdairobotics": [
 "ashby:dexmate",
 1798043473
@@ -5416,6 +5436,10 @@
 "elkvalleyresources|may2027electricalengineeringcoop": [
 "lever:evr",
 1798130708
+],
+"elmington|dataanalyticsinternbusinessintelligence": [
+"simplify",
+1798301117
 ],
 "emersoncollective|summerinternchicagocreddata": [
 "lever:emersoncollective",
@@ -5688,6 +5712,10 @@
 "farmcreditbankoftexas|dataengineerinternclouddataplatformmlai": [
 "greenhouse:farmcreditbankoftexas",
 1798043473
+],
+"feginvestmentadvisors|softwareengineerintern": [
+"simplify",
+1798301117
 ],
 "fieldai|roboticsresearchembodiedaiinternspringsummer2027": [
 "lever:field-ai",
@@ -6112,6 +6140,18 @@
 "hendrickson|machinelearningcoopspring2027": [
 "simplify",
 1798214717
+],
+"henkel|businessanalyticsintern": [
+"simplify",
+1798301117
+],
+"henkel|pricingandanalyticsintern": [
+"simplify",
+1798301117
+],
+"henkel|rdconsumertechnologyinsightsinternsummer2027": [
+"simplify",
+1798301117
 ],
 "hermeus|avionicselectricalengineeringinternsummer2027": [
 "lever:hermeus",
@@ -6833,6 +6873,10 @@
 "greenhouse:lilasciences",
 1798043473
 ],
+"linde|aidigitalintern": [
+"simplify",
+1798301117
+],
 "linde|generativeartificialintelligencemachinelearningintern": [
 "vansh",
 1798224320
@@ -7065,6 +7109,10 @@
 "simplify",
 1798043473
 ],
+"medprogroup|applicationdeveloperintern": [
+"simplify",
+1798301117
+],
 "mercor|datascienceintern": [
 "ashby:mercor",
 1798043473
@@ -7148,6 +7196,10 @@
 "microsoft|researchinternsystemsforefficientllminference": [
 "simplify",
 1798043473
+],
+"midwestheritage|financialdataanalystintern": [
+"simplify",
+1798301117
 ],
 "millerindustries|designautomationdevelopmentintern": [
 "simplify",
@@ -9493,6 +9545,14 @@
 "ashby:starfish-space-inc",
 1798043473
 ],
+"statacorp|econometricsintern": [
+"simplify",
+1798301117
+],
+"statacorp|statisticsintern": [
+"simplify",
+1798301117
+],
 "statestreet|productinterndataintelligence": [
 "simplify",
 1798043473
@@ -10149,6 +10209,18 @@
 "vansh",
 1798043473
 ],
+"universityofnewmexico|studentgisanalystintern": [
+"simplify",
+1798301117
+],
+"universityofnewmexico|studentresearchdataassistantintern": [
+"simplify",
+1798301117
+],
+"universityofnewmexico|studenttechnicalspecialistintern": [
+"simplify",
+1798301117
+],
 "universityofphoenix|dataengineerintern": [
 "vansh",
 1798043473
@@ -10324,6 +10396,10 @@
 "voyagertechnologies|2027softwareengineeringintern": [
 "greenhouse:voyagertechnologiesinc",
 1798043473
+],
+"vseaviation|datamanagementandgovernanceintern": [
+"simplify",
+1798301117
 ],
 "waabi|2027internphdresearchscientist": [
 "lever:waabi",
@@ -10567,6 +10643,7 @@
 "0246a3d2-2a48-4bcd-9726-876322867986": 1798043473,
 "02e33109-08c5-4db7-8881-67294c172584": 1798130708,
 "030385b6-b9d3-4793-bd14-f4571196a104": 1798229119,
+"040407fb-c883-8d94-17c3-ecc32adccad8": 1798301117,
 "043a9454-7fb3-47a2-8a46-c272d8948016": 1798043473,
 "046d2458-3f89-4745-ab71-1f9936788fd4": 1798043473,
 "048ca8da-bfb9-4454-8147-ac9497629634": 1798043473,
@@ -10581,6 +10658,7 @@
 "0916ad59-846f-4635-a68a-276da216a906": 1798130708,
 "09821a51-fbe6-42a7-a566-0d2b5d40fae3": 1798043473,
 "09846827-b931-4a9f-bd64-c3bb8860187b": 1798043473,
+"0994e5db-cab2-724b-a02c-2889e340abf6": 1798301117,
 "09dede8a-c0c9-4db8-a7e5-418d9ef9deb1": 1798287021,
 "0a897c21-0df7-40ba-85f2-694bf6678504": 1798043473,
 "0accbf9e-9b09-4733-b495-fb6dce13ba62": 1798130708,
@@ -10917,6 +10995,7 @@
 "9a57c8ff-dd2b-4547-a46a-44658a699ba5": 1798043473,
 "9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce": 1798043473,
 "9c48b236-e6ad-4b97-9380-c675e5432415": 1798043473,
+"9cf06e6c-aac1-5416-38fc-fce92ae5cee0": 1798301117,
 "9d275e39-e62b-4ee6-9625-97a3ca6b88fe": 1798043473,
 "9d308f2f-7a8a-4f04-b24e-bc6353875cfa": 1798130708,
 "9db49695-8ec8-40ad-b780-c73bb4594567": 1798043473,
@@ -11034,6 +11113,7 @@
 "bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255653": 1798043473,
 "bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712": 1798043473,
 "bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869": 1798130708,
+"barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge": 1798301117,
 "baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1": 1798043473,
 "baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1": 1798130708,
 "baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1": 1798043473,
@@ -11195,6 +11275,8 @@
 "cf7c8043-8fbe-4c7e-b91f-ee6db2a616c5": 1798130708,
 "cffcc83a-eae1-4a8e-bbf7-f7b81a35b803": 1798043473,
 "cffe3bcc-9a6c-41ef-b35c-379be6966fb9": 1798043473,
+"chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway": 1798301117,
+"chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway": 1798301117,
 "cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063": 1798129773,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397": 1798043473,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335": 1798043473,
@@ -12165,11 +12247,15 @@
 "gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437": 1798129773,
 "gvf.bamboohr.com/careers/251": 1798043473,
 "hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043": 1798043473,
+"henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel": 1798301117,
+"henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel": 1798301117,
+"henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel": 1798301117,
 "hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118": 1798043473,
 "hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119": 1798043473,
 "hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137": 1798147735,
 "huaweicanada.recruitee.com/o/intern-researcher-digital-agents-1": 1798043473,
 "hubinternational.wd1.myworkdayjobs.com/en-US/HUBInternational/job/Edmonton-AB/Student-Programmer-Analyst_R0040105": 1798043473,
+"hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755": 1798301117,
 "ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509": 1798043473,
 "iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243": 1798043473,
 "ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200": 1798043473,
@@ -12254,6 +12340,7 @@
 "lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842": 1798129773,
 "leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781": 1798043473,
 "lifeattiktok.com/search/7670281449669790005": 1798043473,
+"linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde": 1798301117,
 "lockheedmartin.eightfold.ai/careers/job/996477363194": 1798229119,
 "lockheedmartin.eightfold.ai/careers/job/996477473620": 1798229119,
 "lockheedmartin.eightfold.ai/careers/job/996477642584": 1798229119,
@@ -12290,6 +12377,7 @@
 "marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853": 1798130708,
 "mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350": 1798043473,
 "mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345": 1798043473,
+"medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou": 1798301117,
 "micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703": 1798130708,
 "millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/AI-Solutions-Engineering-Intern_JR110132-2": 1798043473,
 "millerknoll.wd1.myworkdayjobs.com/MillerKnoll/job/MI---Holland/Product-Data-Quality-Intern_JR110189-1": 1798043473,
@@ -12354,11 +12442,14 @@
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4746318": 1798227319,
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4748029": 1798043473,
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4754187": 1798129773,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea": 1798301117,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1": 1798284922,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e": 1798284922,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715": 1798301117,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839ea2397fdc01a276a0af431c6e": 1798283120,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9": 1798301117,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800": 1798283120,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934": 1798256419,
@@ -12446,6 +12537,9 @@
 "thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059": 1798129773,
 "tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236": 1798043473,
 "tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137": 1798043473,
+"unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm": 1798301117,
+"unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm": 1798301117,
+"unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm": 1798301117,
 "uop.avature.net/careers/JobDetail/26122": 1798043473,
 "vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1": 1798043473,
 "velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77": 1798043473,
@@ -12458,6 +12552,7 @@
 "www.metacareers.com/jobs/1559676779328422": 1798043473,
 "www.metacareers.com/jobs/2700681457060166": 1798043473,
 "www.metacareers.com/jobs/954075164459022": 1798043473,
+"www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263": 1798301117,
 "www.tesla.com/careers/search/job/283995": 1798043473,
 "www.tesla.com/careers/search/job/289496": 1798043473,
 "www.tesla.com/careers/search/job/292366": 1798043473,
