@@ -5273,6 +5273,14 @@
 "greenhouse:datacor",
 1798043473
 ],
+"datadevice|electricalengineerintern": [
+"simplify",
+1798332020
+],
+"datadevice|softwareengineerinternsoftware": [
+"simplify",
+1798332020
+],
 "dedaluslabs|platformengineerinterncoop": [
 "ashby:dedalus-labs",
 1798043473
@@ -6700,6 +6708,22 @@
 "kelvion|peopleanalyticsintern": [
 "simplify",
 1798043473
+],
+"kentuckypersonnelcabinet|teamkentuckyinternshipprogramhealthfamilyservicesofficeofdataanalytics": [
+"simplify",
+1798332020
+],
+"kentuckypersonnelcabinet|teamkentuckyinternshipprograminterneconomicdevelopmentresearchandstrategydivision": [
+"simplify",
+1798332020
+],
+"kentuckypersonnelcabinet|teamkentuckyinternshipprogrampublicprotectionofficeofinformationtechnology": [
+"simplify",
+1798332020
+],
+"kentuckypersonnelcabinet|teamkentuckyinternshiptransportationdepartmentofhighways": [
+"simplify",
+1798332020
 ],
 "keplercommunications|embeddedsoftwareengineeringintern": [
 "vansh",
@@ -10449,6 +10473,10 @@
 "simplify",
 1798129773
 ],
+"villageofhoffmanestates|spatialtechnologyintern": [
+"simplify",
+1798332020
+],
 "virginiagreen|applicationsanalyticsintern": [
 "lever:virginiagreen",
 1798043473
@@ -10809,6 +10837,7 @@
 "247051e6-340d-475e-bf45-a710f339dcf4": 1798043473,
 "24c69367-3dfe-428e-98e6-0a6bf94a00e1": 1798043473,
 "24e6e7ca-480f-1c3f-9155-9be186ad16d1": 1798302917,
+"2606ccbc-c0a9-ce82-412b-e04d093880a0": 1798332020,
 "2615a3dd-3aa5-47ba-9a80-f7725d698200": 1798043473,
 "262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa": 1798043473,
 "26ae2e7c-2a11-453f-a661-96431051a939": 1798043473,
@@ -11085,6 +11114,7 @@
 "9a57c8ff-dd2b-4547-a46a-44658a699ba5": 1798043473,
 "9ba53c5b-dcc7-4e6c-8ecc-0647a62761ce": 1798043473,
 "9c48b236-e6ad-4b97-9380-c675e5432415": 1798043473,
+"9cc1f42f-941c-f2a1-20fd-3407864051a9": 1798332020,
 "9cf06e6c-aac1-5416-38fc-fce92ae5cee0": 1798301117,
 "9d275e39-e62b-4ee6-9625-97a3ca6b88fe": 1798043473,
 "9d308f2f-7a8a-4f04-b24e-bc6353875cfa": 1798130708,
@@ -12438,6 +12468,10 @@
 "keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018": 1798043473,
 "kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027": 1798129773,
 "kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655": 1798147735,
+"kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet": 1798332020,
+"kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet": 1798332020,
+"kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet": 1798332020,
+"kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet": 1798332020,
 "lamresearch.eightfold.ai/careers/job/1099557272232": 1798227319,
 "learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1": 1798043473,
 "learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680": 1798043473,
@@ -12664,6 +12698,7 @@
 "viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457": 1798129773,
 "willisre.wd107.myworkdayjobs.com/careers/job/Atlanta-US/Intern---Catastrophe-Analytics---Advisory_JR309": 1798283120,
 "www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578": 1798043473,
+"www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0": 1798332020,
 "www.governmentjobs.com/careers/huntsville/jobs/5584640-0": 1798317620,
 "www.governmentjobs.com/careers/mountainview/jobs/5576983-0": 1798317620,
 "www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850?ats=successfactors": 1798284922,
