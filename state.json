@@ -4097,6 +4097,10 @@
 "simplify",
 1798043473
 ],
+"americanindustrialtransport|softwaredevelopmentqualityassuranceintern": [
+"simplify",
+1798369820
+],
 "americantrim|artificialintelligencecoop": [
 "simplify",
 1798166117
@@ -4997,6 +5001,10 @@
 "greenhouse:clear",
 1798342519
 ],
+"clear|engineeringintern": [
+"simplify",
+1798369820
+],
 "clera|aiengineeringintern": [
 "ashby:clera",
 1798043473
@@ -5533,17 +5541,29 @@
 "simplify",
 1798368019
 ],
+"engie|applicationdevelopmentinterngridscalerenewablesgis": [
+"simplify",
+1798369820
+],
 "engie|applicationintegrationintern": [
 "simplify",
 1798368019
 ],
+"engie|datatransformationintern": [
+"simplify",
+1798369820
+],
 "engie|gisinterngridscalerenewables": [
 "simplify",
-1798364419
+1798369820
 ],
 "engie|performanceanalyticsintern": [
 "simplify",
 1798368019
+],
+"engie|performancereportingintern": [
+"simplify",
+1798369820
 ],
 "engramme|backendsoftwareengineercoopextendedinternship": [
 "ashby:engramme",
@@ -11021,6 +11041,7 @@
 "642bc3ac-1d1f-400a-975e-a80e745f277b": 1798043473,
 "6433edb6-76be-409f-9a73-9b9d9c207f9f": 1798043473,
 "64b2ecb3-4136-47a1-af89-5a3b984d6645": 1798130708,
+"6509ee70-a027-4564-8c52-a940ca8d35b3": 1798369820,
 "655f9937-a4ce-4e7d-80e2-a6659af07329": 1798043473,
 "663eecca-0951-4354-9a0f-14b52aa72ab9": 1798130708,
 "666cac72-9e06-46ee-aea0-576f766338b2": 1798043473,
@@ -12037,6 +12058,7 @@
 "gh:8495723002": 1798043473,
 "gh:8496900": 1798043473,
 "gh:8498389": 1798043473,
+"gh:8501848": 1798369820,
 "gh:8506861": 1798043473,
 "gh:8507036": 1798342519,
 "gh:8508232": 1798043473,
@@ -12452,7 +12474,11 @@
 "jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692": 1798287021,
 "jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780": 1798043473,
 "jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655?ats=successfactors": 1798368019,
+"jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255?ats=successfactors": 1798369820,
+"jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355?ats=successfactors": 1798369820,
 "jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655?ats=successfactors": 1798368019,
+"jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555?ats=successfactors": 1798369820,
+"jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755?ats=successfactors": 1798369820,
 "jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555?ats=successfactors": 1798364419,
 "jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055?ats=successfactors": 1798368019,
 "jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600?ats=successfactors": 1798043473,
