@@ -1945,6 +1945,10 @@
 "name": "Clarity Innovations",
 "seeded": true
 },
+"greenhouse:clear": {
+"name": "CLEAR",
+"seeded": true
+},
 "greenhouse:clenera": {
 "name": "Cl\u0113nera",
 "seeded": true
@@ -4988,6 +4992,10 @@
 "clariusmobilehealth|softwaredevelopmentcoop": [
 "vansh",
 1798043473
+],
+"clear|conversationalaimemberexperienceintern": [
+"greenhouse:clear",
+1798342519
 ],
 "clera|aiengineeringintern": [
 "ashby:clera",
@@ -12014,6 +12022,7 @@
 "gh:8496900": 1798043473,
 "gh:8498389": 1798043473,
 "gh:8506861": 1798043473,
+"gh:8507036": 1798342519,
 "gh:8508232": 1798043473,
 "gh:8509792": 1798043473,
 "gh:8510153": 1798043473,
