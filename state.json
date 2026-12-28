@@ -4005,6 +4005,10 @@
 "simplify",
 1798328117
 ],
+"advantest|electricalengineerintern": [
+"simplify",
+1798416623
+],
 "aecom|projectsupportintern": [
 "simplify",
 1798043473
@@ -4308,6 +4312,10 @@
 "asml|softwareengineerintern": [
 "simplify",
 1798043473
+],
+"associated|lifecycleanalystintern": [
+"simplify",
+1798416623
 ],
 "asteralabs|amsdesignverificationengineerintern": [
 "greenhouse:asteraearlycareer2027",
@@ -4752,6 +4760,14 @@
 "bostondynamics|softwareinternmultipleteams": [
 "vansh",
 1798043473
+],
+"bostonpublichealthcommission|aiengineerintern": [
+"simplify",
+1798416623
+],
+"bostonpublichealthcommission|healthsystemnavigatorinternschoolbasedhealthcenters": [
+"simplify",
+1798416623
 ],
 "botauto|interndeeplearningengineer": [
 "greenhouse:botauto",
@@ -8905,6 +8921,10 @@
 "lever:rosaiclabs",
 1798043473
 ],
+"routeone|businessintelligenceintern": [
+"simplify",
+1798416623
+],
 "royalbankofcanada|aidatascientistintern": [
 "simplify",
 1798043473
@@ -9237,6 +9257,10 @@
 "ashby:semgrep",
 1798043473
 ],
+"seminoleelectriccooperative|loadforecastingcoop": [
+"simplify",
+1798416623
+],
 "sephora|aianalystinternmerchandising": [
 "simplify",
 1798283120
@@ -9488,6 +9512,10 @@
 "simberobotics|robotsoftwareengineerinternspringsummer2027": [
 "lever:SimbeRobotics",
 1798043473
+],
+"simmondsprecisionproducts|softwareengineercoop": [
+"simplify",
+1798416623
 ],
 "singlestore|softwareengineerinternengine2027": [
 "greenhouse:singlestore",
@@ -10353,6 +10381,10 @@
 "greenhouse:transmarketgroup",
 1798043473
 ],
+"transtechgroup|businessdataanalystinternaifabric": [
+"simplify",
+1798416623
+],
 "trenerrobotics|roboticsengineerlabtechnicianintern": [
 "ashby:trener-robotics",
 1798130708
@@ -10941,6 +10973,7 @@
 "2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae": 1798043473,
 "2b98602b-2060-45c7-a916-ae7ca9656fd3": 1798130708,
 "2bad3e47-6c00-4ec2-94b5-feb4009619c9": 1798130708,
+"2bc03731-0e10-40bd-a980-bea0d9de1afa": 1798416623,
 "2bcba5c3-c6e7-407c-92b2-73027594789e": 1798043473,
 "2c833180-484f-4657-80e3-f822cf1a0285": 1798043473,
 "2d00752c-b3f2-40e1-9c50-60147c858d0b": 1798043473,
@@ -11074,6 +11107,7 @@
 "62e45b20-cbdc-4d16-9466-00bc158b7a7f": 1798043473,
 "6318615a-25da-f43d-5231-0222d2f4a456": 1798299623,
 "63b0654a-9849-4d74-bc3f-94b2ccceb2c2": 1798043473,
+"63c8eb61-8f10-4ecf-bbae-279ca27342ae": 1798416623,
 "640ac3fb-dae5-4738-95b9-9cb80cc7ad15": 1798043473,
 "642bc3ac-1d1f-400a-975e-a80e745f277b": 1798043473,
 "6433edb6-76be-409f-9a73-9b9d9c207f9f": 1798043473,
@@ -11191,6 +11225,7 @@
 "96370d1b-d35e-446b-8e26-dce088860099": 1798043473,
 "96a6423e-7439-4cb4-9109-117b14e47f7c": 1798043473,
 "96ee45fb-f094-4751-a43d-3e376f32667f": 1798043473,
+"97125276-4780-4e11-a423-c8307f114837": 1798416623,
 "97918981-2ef3-4f17-96e1-1ad379f7dab1": 1798130708,
 "979c12dd-e71a-41b5-9c5f-a0d7204a22f6": 1798043473,
 "9806ab8c-3b04-4073-0708-0f44031d5c5e": 1798299623,
@@ -12637,7 +12672,11 @@
 "motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365": 1798043473,
 "motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914": 1798129773,
 "my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1": 1798043473,
+"myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700": 1798416623,
+"myjobs.adp.com/associated/cx/job-details?reqId=5001243193106": 1798416623,
 "myjobs.adp.com/bessemer/job/5001244571500": 1798043473,
+"myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006": 1798416623,
+"myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606": 1798416623,
 "myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806": 1798213222,
 "myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242066506": 1798213222,
 "myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242070400": 1798213222,
@@ -12657,6 +12696,7 @@
 "myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306": 1798213222,
 "myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900": 1798214717,
 "myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500": 1798214717,
+"myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406": 1798416623,
 "myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206": 1798227319,
 "myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300": 1798227319,
 "myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200": 1798227319,
