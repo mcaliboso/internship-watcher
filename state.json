@@ -305,6 +305,10 @@
 "name": "Bedrock Robotics",
 "seeded": true
 },
+"ashby:beli": {
+"name": "Beli",
+"seeded": true
+},
 "ashby:benchling": {
 "name": "Benchling",
 "seeded": true
@@ -441,6 +445,10 @@
 "name": "Composio",
 "seeded": true
 },
+"ashby:concept": {
+"name": "Concept",
+"seeded": true
+},
 "ashby:conductorai": {
 "name": "ConductorAI",
 "seeded": true
@@ -479,6 +487,10 @@
 },
 "ashby:cuspai": {
 "name": "CuspAI",
+"seeded": true
+},
+"ashby:cypherpunk": {
+"name": "Cypherpunk",
 "seeded": true
 },
 "ashby:cyvl": {
@@ -4677,6 +4689,14 @@
 "simplify",
 1798414526
 ],
+"beli|datascienceinternsummer2027": [
+"ashby:beli",
+1798490118
+],
+"beli|softwareengineerinternsummer2027": [
+"ashby:beli",
+1798490118
+],
 "benchling|softwareengineerinternsummer2027": [
 "ashby:benchling",
 1798043473
@@ -5317,6 +5337,10 @@
 "simplify",
 1798283120
 ],
+"crownequipment|dataservicesanalystcoop": [
+"simplify",
+1798490118
+],
 "crusoe|aiappliedresearchphdinternsummer2027": [
 "ashby:crusoe",
 1798043473
@@ -5344,6 +5368,10 @@
 "cylndrstudios|juniordeveloperintern": [
 "vansh",
 1798043473
+],
+"cypherpunk|softwareengineeringintern": [
+"ashby:cypherpunk",
+1798490118
 ],
 "cyvl|dataoperationsinternsummer2027": [
 "ashby:cyvl",
@@ -6209,6 +6237,10 @@
 "ashby:gritt",
 1798130708
 ],
+"growmark|mifieldagronomyintern": [
+"simplify",
+1798490118
+],
 "gsacapital|softwaredeveloperintern": [
 "greenhouse:gsacapital",
 1798043473
@@ -6372,6 +6404,10 @@
 "heronpower|internpowerelectronicsengineerpowermagneticssummer2027": [
 "ashby:heron-power",
 1798130708
+],
+"herschend|insightsanalyticsintern": [
+"simplify",
+1798490118
 ],
 "hewlettpackardenterprise|technologysolutionsintern": [
 "simplify",
@@ -6559,7 +6595,7 @@
 ],
 "ibm|hardwaredeveloperintern": [
 "simplify",
-1798214717
+1798490118
 ],
 "ibm|hardwaredeveloperinternsupplychain": [
 "simplify",
@@ -6801,6 +6837,10 @@
 "simplify",
 1798043473
 ],
+"intuitivesurgical|reinforcementlearningengineerintern": [
+"simplify",
+1798490118
+],
 "inversionspace|avionicsembeddedsoftwareengineersummerinternship2027": [
 "greenhouse:inversionspace",
 1798043473
@@ -6860,6 +6900,10 @@
 "judihealth|aisolutionsintern": [
 "greenhouse:judihealth",
 1798043473
+],
+"jwagner|analyticsandaiintern": [
+"simplify",
+1798490118
 ],
 "kaiserpermanente|dataanalyticsintern": [
 "vansh",
@@ -7925,6 +7969,26 @@
 "greenhouse:muonspace",
 1798043473
 ],
+"murataamericas|analogdesignintern": [
+"simplify",
+1798490118
+],
+"murataamericas|analogmixedsignalasicautomationcharacterizationintern": [
+"simplify",
+1798490118
+],
+"murataamericas|internradiofrequencyintegratedcircuitdesignvalidationandcharacterization": [
+"simplify",
+1798490118
+],
+"murataamericas|rficdesignintern": [
+"simplify",
+1798490118
+],
+"murataamericas|testengineeringsoftwaredevelopmentintern": [
+"simplify",
+1798490118
+],
 "nationalbasketballplayersassociation|dataanalyticsintern": [
 "simplify",
 1798287021
@@ -8264,6 +8328,10 @@
 "orennia|analyticsintern": [
 "greenhouse:orennia",
 1798043473
+],
+"ournationalconversation|softwaredevelopmentintern": [
+"simplify",
+1798490118
 ],
 "overviewenergy|electricalengineeringintern": [
 "simplify",
@@ -10869,6 +10937,10 @@
 "vansh",
 1798129773
 ],
+"wecenergygroup|gisandsurveymappingintern": [
+"simplify",
+1798490118
+],
 "weg|applicationengineerintern": [
 "simplify",
 1798043473
@@ -11173,6 +11245,7 @@
 "247051e6-340d-475e-bf45-a710f339dcf4": 1798043473,
 "24c69367-3dfe-428e-98e6-0a6bf94a00e1": 1798043473,
 "24e6e7ca-480f-1c3f-9155-9be186ad16d1": 1798302917,
+"25876312-d48f-4464-bf22-3080b0ed9187": 1798490118,
 "2606ccbc-c0a9-ce82-412b-e04d093880a0": 1798332020,
 "2615a3dd-3aa5-47ba-9a80-f7725d698200": 1798043473,
 "262e9ed7-ea7f-4b28-abdc-8e9f3a5c4daa": 1798043473,
@@ -11335,6 +11408,7 @@
 "6509ee70-a027-4564-8c52-a940ca8d35b3": 1798369820,
 "655f9937-a4ce-4e7d-80e2-a6659af07329": 1798043473,
 "663eecca-0951-4354-9a0f-14b52aa72ab9": 1798130708,
+"6650a9e5-30e8-4742-979c-7bc3efe0845b": 1798490118,
 "666cac72-9e06-46ee-aea0-576f766338b2": 1798043473,
 "6741d7db-47e5-4ccf-835c-0abb2d03d774": 1798043473,
 "67b76194-6cc0-4d37-a3e3-c21a14ff4a26": 1798043473,
@@ -11373,6 +11447,7 @@
 "78a9e57d-c213-405b-9cf3-6e68109a4ce7": 1798043473,
 "791e2c8b-be0d-42c6-85f1-4a7c101dc484": 1798130708,
 "7967cd44-5469-48b8-b69f-f036e4098464": 1798043473,
+"79b9582a-87bb-4540-86b9-06d2b4f30df5": 1798490118,
 "79fdda46-4ff5-42c7-b208-55f2084cdb8c": 1798043473,
 "7af8aa4e-ba84-49ba-bc53-19358f4564ff": 1798043473,
 "7b20b929-d9a4-4995-a472-16cd4925a877": 1798043473,
@@ -11659,6 +11734,7 @@
 "careers.ibm.com/en_US/careers/JobDetail?jobId=130110": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=130788": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=130876": 1798214717,
+"careers.ibm.com/en_US/careers/JobDetail?jobId=130928": 1798490118,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=131135": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=131307": 1798214717,
 "careers.ibm.com/en_US/careers/JobDetail?jobId=131827": 1798214717,
@@ -11726,6 +11802,8 @@
 "careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300?ats=successfactors": 1798281619,
 "careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500?ats=successfactors": 1798283120,
 "careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855?ats=successfactors": 1798283120,
+"careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933?ats=successfactors": 1798490118,
+"careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500?ats=successfactors": 1798490118,
 "careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100?ats=successfactors": 1798043473,
 "careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655?ats=successfactors": 1798281619,
 "careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455?ats=successfactors": 1798281619,
@@ -11771,6 +11849,7 @@
 "d3a40705-2e66-4ed0-8bf1-f5fe4bb6dfc3": 1798130708,
 "d4184c04-b963-489a-9a0b-91bc57d6267e": 1798043473,
 "d5ade048-5555-4a77-b002-d117254b6e6b": 1798130708,
+"d687235c-cb19-4675-b75c-7c6a0b525916": 1798490118,
 "d6a1b110-10ad-4b5e-83a0-88c5fd7bc891": 1798043473,
 "d6e4c144-c430-43ec-afea-c5b61d6b649d": 1798287021,
 "d7fb089c-db8a-4877-a5f3-73a09e67f54b": 1798043473,
@@ -12826,6 +12905,7 @@
 "jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555?ats=successfactors": 1798364419,
 "jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055?ats=successfactors": 1798368019,
 "jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600?ats=successfactors": 1798043473,
+"jobs.growmark.com/fssystem/job/Vandalia-MiField-Agronomy-Intern-South-Central-FS,-Inc_-Bond,-Marion,-Fayette-County,-IL-IL-62471/1426331700?ats=successfactors": 1798490118,
 "jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000?ats=successfactors": 1798284922,
 "jobs.hii-tsd.com/job/Crane,-IN-Software-Engineer,-Intern-Summer-2027-30942-Indi/1445119200?ats=successfactors": 1798284922,
 "jobs.hii-tsd.com/job/Roanoke,-VA-Software-Engineer-(SkillBridge-Intern)-23875-Virg/1306553600?ats=successfactors": 1798284922,
@@ -12844,6 +12924,13 @@
 "jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false": 1798043473,
 "jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false": 1798043473,
 "jobs.keysight.com/jobs/63801?icims=1&lang=en-us": 1798043473,
+"jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800?ats=successfactors": 1798490118,
+"jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400?ats=successfactors": 1798490118,
+"jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500?ats=successfactors": 1798490118,
+"jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800?ats=successfactors": 1798490118,
+"jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300?ats=successfactors": 1798490118,
+"jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100?ats=successfactors": 1798490118,
+"jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800?ats=successfactors": 1798490118,
 "jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800?ats=successfactors": 1798129773,
 "jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417?ats=successfactors": 1798043473,
 "jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533?ats=successfactors": 1798043473,
@@ -12862,7 +12949,9 @@
 "jobs.smartrecruiters.com/BoschGroup/744000168532854": 1798043473,
 "jobs.smartrecruiters.com/Intuitive/744000168572679": 1798043473,
 "jobs.smartrecruiters.com/Intuitive/744000168821019": 1798129773,
+"jobs.smartrecruiters.com/Intuitive/744000169163197": 1798490118,
 "jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949": 1798043473,
+"jobs.smartrecruiters.com/OurNationalConversation/744000169149440": 1798490118,
 "jobs.smartrecruiters.com/RedBull/744000167520410": 1798043473,
 "jobs.smartrecruiters.com/RedBull/744000167524309": 1798043473,
 "jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968": 1798043473,
@@ -13126,6 +13215,7 @@
 "unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm": 1798301117,
 "unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm": 1798301117,
 "uop.avature.net/careers/JobDetail/26122": 1798043473,
+"us-careers.crown.com/job/New-Bremen-Data-Services-Analyst-Co-Op-Spring-2027-Indefinite-Work-Authorization-Required-OH-45869/1443984300?ats=successfactors": 1798490118,
 "vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1": 1798043473,
 "velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77": 1798043473,
 "vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213": 1798043473,
