@@ -6110,6 +6110,14 @@
 "greenhouse:fspco-op012325",
 1798043473
 ],
+"forjmedical|designsoftwareengineerintern": [
+"simplify",
+1798575021
+],
+"forjmedical|softwareengineerinternsummer2027": [
+"simplify",
+1798575021
+],
 "forwardnetworks|aiengineeringintern": [
 "greenhouse:forwardnetworks",
 1798043473
@@ -8610,6 +8618,10 @@
 "greenhouse:parallel",
 1798043473
 ],
+"parsons|electroopticalsystemscomputervisionintern": [
+"simplify",
+1798575021
+],
 "parspec|appliedaiengineerintern": [
 "ashby:parspec",
 1798043473
@@ -8945,6 +8957,10 @@
 "quadrillion|softwareengineeringinternsummer2027": [
 "ashby:quadrillion-labs",
 1798043473
+],
+"qualcomm|governmenttechnologiesmachinelearningaiengineerinternmultipleteams": [
+"simplify",
+1798575021
 ],
 "quberesearchtechnologies|2027internshipbusinessdataanalytics": [
 "greenhouse:quberesearchandtechnologies",
@@ -13157,6 +13173,8 @@
 "jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133?ats=successfactors": 1798283120,
 "jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600?ats=successfactors": 1798284922,
 "jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276": 1798510124,
+"jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073": 1798575021,
+"jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085": 1798575021,
 "jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876": 1798043473,
 "jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878": 1798043473,
 "jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692": 1798287021,
@@ -13350,11 +13368,13 @@
 "oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266": 1798043473,
 "pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117": 1798043473,
 "palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite": 1798287021,
+"parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936": 1798575021,
 "plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782": 1798211118,
 "pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1": 1798043473,
 "proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1": 1798043473,
 "proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1": 1798043473,
 "q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply": 1798043473,
+"qualcomm.eightfold.ai/careers/job/446723037891": 1798575021,
 "rallyassets.bamboohr.com/careers/77": 1798043473,
 "rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332": 1798043473,
 "rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---GRM--Financial-Crimes-Reporting-Intern--4-months-_R-0000195925-1": 1798043473,
