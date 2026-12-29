@@ -3027,6 +3027,10 @@
 "name": "SharkNinja",
 "seeded": true
 },
+"greenhouse:sharpelectronics": {
+"name": "Sharp Electronics",
+"seeded": true
+},
 "greenhouse:shein": {
 "dead": 1798043473,
 "name": "SHEIN"
@@ -5005,6 +5009,10 @@
 "caresource|2027summerinternshipitencountermodernizationandautomation": [
 "simplify",
 1798476039
+],
+"caresource|2027summerinternshipqualityandperformanceoutcomes": [
+"simplify",
+1798576536
 ],
 "caresource|workforceanalyticsintern": [
 "simplify",
@@ -9430,6 +9438,10 @@
 "vansh",
 1798043473
 ],
+"saic|juniorembeddedsoftwareengineerintern": [
+"simplify",
+1798576536
+],
 "saintgobain|manufacturingdatabusinessintelligenceintern": [
 "vansh",
 1798043473
@@ -9789,6 +9801,14 @@
 "sharkninja|summer2027softwaredevelopmenttestengineeringcoopmaytoaugust": [
 "greenhouse:sharkninjaoperatingllc",
 1798043473
+],
+"sharpelectronics|aiautomationsummerintern": [
+"greenhouse:sharpelectronics",
+1798576536
+],
+"sharpelectronics|summeritaiintern": [
+"greenhouse:sharpelectronics",
+1798576536
 ],
 "shell|digitaltechnologyintern": [
 "simplify",
@@ -12069,6 +12089,7 @@
 "careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053": 1798198822,
 "caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766": 1798476039,
 "caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786": 1798476039,
+"caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177": 1798576536,
 "cb1e91f1-71a3-40a6-ae1e-72421847e81a": 1798043473,
 "cb3559f0-2514-45f1-8d36-a11fa1dded0c": 1798043473,
 "cbabd1ae-568b-4f70-933b-3f462f76c1b5": 1798229119,
@@ -12193,6 +12214,7 @@
 "egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155": 1798043473,
 "egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279288": 1798043473,
 "egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061": 1798043473,
+"eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251": 1798576536,
 "elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613": 1798043473,
 "encepta.bamboohr.com/careers/189": 1798043473,
 "encepta.bamboohr.com/careers/190": 1798043473,
@@ -12303,6 +12325,7 @@
 "gh:4472154009": 1798043473,
 "gh:4472540009": 1798043473,
 "gh:4478239009": 1798043473,
+"gh:4482958009": 1798576536,
 "gh:4483188009": 1798130708,
 "gh:4486674009": 1798043473,
 "gh:4504499009": 1798043473,
@@ -12326,6 +12349,7 @@
 "gh:4552580009": 1798043473,
 "gh:4557005009": 1798043473,
 "gh:4560162009": 1798043473,
+"gh:4562130009": 1798576536,
 "gh:4562504009": 1798130708,
 "gh:4566507009": 1798129773,
 "gh:4601309006": 1798130708,
