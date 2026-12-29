@@ -3534,6 +3534,10 @@
 "name": "Colibri Group",
 "seeded": true
 },
+"lever:cologix": {
+"name": "Cologix",
+"seeded": true
+},
 "lever:crestoperations": {
 "name": "Crest Industries",
 "seeded": true
@@ -4081,6 +4085,14 @@
 "simplify",
 1798301117
 ],
+"altrenai|aidatascienceintern": [
+"simplify",
+1798510124
+],
+"altrenai|aidatascienceinternsimulationoptimizationandreinforcementlearning": [
+"simplify",
+1798510124
+],
 "amazon|juniorsoftwaredevelopmentengineerintern": [
 "vansh",
 1798043473
@@ -4285,6 +4297,14 @@
 "greenhouse:arcesiumllc",
 1798043473
 ],
+"archerdanielsmidland|auditdataanalyticsintern": [
+"simplify",
+1798510124
+],
+"archerdanielsmidland|powerbidatabasemanagementintern": [
+"simplify",
+1798510124
+],
 "aretassociates|scientificcomputingintern": [
 "simplify",
 1798231220
@@ -4336,6 +4356,10 @@
 "asml|softwareengineerintern": [
 "simplify",
 1798043473
+],
+"asrcfederal|electronicstechnicianintern": [
+"simplify",
+1798510124
 ],
 "associated|lifecycleanalystintern": [
 "simplify",
@@ -4553,6 +4577,30 @@
 "simplify",
 1798284922
 ],
+"baesystems|softwareengineer1intern": [
+"simplify",
+1798510124
+],
+"baesystems|softwareengineer2intern": [
+"simplify",
+1798510124
+],
+"baesystems|softwareintern2": [
+"simplify",
+1798510124
+],
+"baesystems|technical3intern": [
+"simplify",
+1798510124
+],
+"baesystems|technicalintern3": [
+"simplify",
+1798510124
+],
+"baesystems|technicalintern4": [
+"simplify",
+1798510124
+],
 "baiduusa|forwarddeployedengineerintern": [
 "greenhouse:baidu",
 1798043473
@@ -4740,6 +4788,10 @@
 "biohub|airesearchscientistintern": [
 "greenhouse:biohub",
 1798043473
+],
+"bitdeer|researchengineermodelefficiencyintern": [
+"simplify",
+1798510124
 ],
 "blacksmith|softwareengineeringintern": [
 "ashby:Blacksmith",
@@ -5192,6 +5244,10 @@
 "collinearai|mtsresearchscientistinternship": [
 "ashby:collinear-ai",
 1798043473
+],
+"cologix|summerinternshipbusinessintelligencedataanalytics": [
+"lever:cologix",
+1798510124
 ],
 "commonwealthfusionsystems|internelectricalengineerrfheatingsystemsspring2027": [
 "lever:cfsenergy",
@@ -6136,6 +6192,10 @@
 "genentech|summerinternstructuresimulationaidd": [
 "simplify",
 1798043473
+],
+"generalatomics|undergraduateinterntechnical": [
+"simplify",
+1798510124
 ],
 "generaldynamicsinformationtechnology|dataanalyticsassociateintern": [
 "vansh",
@@ -8309,6 +8369,10 @@
 "simplify",
 1798043473
 ],
+"nvidia|productmanagementmbainterngamingcontentcreationandpcai": [
+"simplify",
+1798510124
+],
 "oceaneering|croboticsalgorithmdeveloperintern": [
 "simplify",
 1798229119
@@ -8749,6 +8813,10 @@
 "simplify",
 1798043473
 ],
+"portauthoritynynj|summerinternezpasscustomerservicedataanalytics": [
+"simplify",
+1798510124
+],
 "portauthoritynynj|summerinternstrategicanalysisforecasting": [
 "simplify",
 1798043473
@@ -8788,6 +8856,18 @@
 "primordiant|robotsoftwareintern": [
 "vansh",
 1798159819
+],
+"progressrail|aiintern3studentsupport": [
+"simplify",
+1798510124
+],
+"progressrail|intern3studentsupport": [
+"simplify",
+1798510124
+],
+"progressrail|softwareintern3studentsupport": [
+"simplify",
+1798510124
 ],
 "proofpoint|aiengineerintern": [
 "simplify",
@@ -8952,6 +9032,10 @@
 "redwire|hardwareengineeringintern": [
 "simplify",
 1798283120
+],
+"redwire|softwareengineerintern": [
+"simplify",
+1798510124
 ],
 "redwoodresearch|empiricalresearchintern": [
 "simplify",
@@ -9993,6 +10077,22 @@
 "vansh",
 1798043473
 ],
+"spglobal|etssinternimpact": [
+"simplify",
+1798510124
+],
+"spglobal|fcrsinternimpact": [
+"simplify",
+1798510124
+],
+"spglobal|summerinterngpcsimpact": [
+"simplify",
+1798510124
+],
+"spglobal|upstreaminternimpact": [
+"simplify",
+1798510124
+],
 "splc|interndevelopmentsystemsdataintegritysummer2027": [
 "greenhouse:southernpovertylawcenter",
 1798043473
@@ -10780,6 +10880,14 @@
 "unitededucators|dataengineerintern": [
 "vansh",
 1798043473
+],
+"unitedstatessteel|itsoftwareintern": [
+"simplify",
+1798510124
+],
+"unitedstatessteel|softwareengineerintern": [
+"simplify",
+1798510124
 ],
 "universityofnewmexico|studentgisanalystintern": [
 "simplify",
@@ -11680,6 +11788,8 @@
 "apply.careers.microsoft.com/careers/job/1970393557141753": 1798043473,
 "apply.careers.microsoft.com/careers/job/1970393557158988": 1798129773,
 "apply.careers.microsoft.com/careers/job/1970393557167996": 1798488318,
+"apply.workable.com/altrenai/j/263B34D737/apply": 1798510124,
+"apply.workable.com/altrenai/j/AC536E5EE2/apply": 1798510124,
 "apply.workable.com/connectprep/j/620BFD5091/apply": 1798222220,
 "apply.workable.com/evolv-technology/j/0419C27B80/apply": 1798130708,
 "apply.workable.com/evolv-technology/j/164E81E772/apply": 1798043473,
@@ -11737,6 +11847,7 @@
 "be41a03c-460e-4ff7-b817-f012aa1c4b37": 1798043473,
 "bff24001-5489-2b5f-fff3-87abfad75207": 1798299623,
 "biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750": 1798043473,
+"bitdeer.breezy.hr/p/c45e44fa50c6/apply": 1798510124,
 "blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788": 1798472120,
 "bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946": 1798043473,
 "bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849": 1798130708,
@@ -12021,6 +12132,7 @@
 "f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d": 1798043473,
 "f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7": 1798043473,
 "f1a72f5b-6157-47c1-8de9-379a32c7419f": 1798043473,
+"f1f41a6a-05d0-45d2-9c69-a32a69b39ade": 1798510124,
 "f221738b-e97c-4ce3-a12a-17ada2b855e4": 1798043473,
 "f22cee0e-55d9-42cd-806e-1c1fc7217770": 1798130708,
 "f2443351-6105-44fb-8024-f31b9ba60d0b": 1798043473,
@@ -12976,6 +13088,7 @@
 "jobs.crh.com/job/Atlanta-Business-Intelligence-Data-Analytics-Intern-GA-30328/1468422333?ats=successfactors": 1798283120,
 "jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133?ats=successfactors": 1798283120,
 "jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600?ats=successfactors": 1798284922,
+"jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276": 1798510124,
 "jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876": 1798043473,
 "jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878": 1798043473,
 "jobs.dayforcehcm.com/en-US/padnos/candidateportal/jobs/8692": 1798287021,
@@ -13001,6 +13114,7 @@
 "jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false": 1798129773,
 "jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false": 1798043473,
 "jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false": 1798043473,
+"jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false": 1798510124,
 "jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false": 1798129773,
 "jobs.jobvite.com/panynj/job/ocNeBfwy?nl=1&nl=1&fr=false": 1798486531,
 "jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false": 1798486531,
@@ -13163,6 +13277,7 @@
 "ninjaholdings.breezy.hr/p/23a015fea536/apply": 1798043473,
 "ninjaholdings.breezy.hr/p/85be8c78a2ba/apply": 1798043473,
 "nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727": 1798043473,
+"nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420": 1798510124,
 "opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800?ats=successfactors": 1798283120,
 "oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266": 1798043473,
 "pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117": 1798043473,
@@ -13195,6 +13310,7 @@
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37": 1798281619,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839ea2397fdc01a276a0af431c6e": 1798283120,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9": 1798301117,
+"recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f": 1798510124,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a7887a1a2397e2501a275b5d6153800": 1798283120,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526": 1798302917,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272": 1798281619,
@@ -13260,6 +13376,22 @@
 "siemens.avature.net/en_US/externaljobs/JobDetail/532096": 1798216519,
 "siemens.avature.net/en_US/externaljobs/JobDetail/532871": 1798214717,
 "siemens.avature.net/en_US/externaljobs/JobDetail/532917": 1798214717,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304264": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049": 1798510124,
+"sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347": 1798510124,
 "sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774": 1798500918,
 "sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841": 1798500918,
 "sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854": 1798500918,
@@ -13268,6 +13400,10 @@
 "sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765": 1798500918,
 "sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055": 1798500918,
 "snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254": 1798043473,
+"spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1": 1798510124,
+"spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569": 1798510124,
+"spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553": 1798510124,
+"spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1": 1798510124,
 "spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1": 1798043473,
 "statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460": 1798043473,
 "statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496": 1798043473,
@@ -13339,6 +13475,10 @@
 "www.tesla.com/careers/search/job/293429": 1798043473,
 "www.tesla.com/careers/search/job/293527": 1798043473,
 "www.tesla.com/careers/search/job/293543": 1798043473,
-"www.tesla.com/careers/search/job/293546": 1798043473
+"www.tesla.com/careers/search/job/293546": 1798043473,
+"xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478": 1798510124,
+"xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481": 1798510124,
+"xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252": 1798510124,
+"xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323": 1798510124
 }
 }
