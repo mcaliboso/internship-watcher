@@ -5328,7 +5328,7 @@
 ],
 "copart|softwareengineerintern": [
 "simplify",
-1798043473
+1798587328
 ],
 "copart|softwareengineerinternerp": [
 "vansh",
@@ -7413,6 +7413,10 @@
 "londoncomputersystems|softwaredevelopmentcoopintern": [
 "simplify",
 1798283120
+],
+"loop|aisoftwareengineerintern": [
+"simplify",
+1798587328
 ],
 "losangelescapital|businesssystemsengineeringintern": [
 "simplify",
@@ -10542,6 +10546,10 @@
 "simplify",
 1798299623
 ],
+"teradyne|softwareengineeringcoop": [
+"simplify",
+1798587328
+],
 "terraformpower|performanceengineeringintern": [
 "simplify",
 1798473920
@@ -11449,6 +11457,7 @@
 "07a2b29b-2b3e-49ab-8faf-83a63b796153": 1798043473,
 "08930bb0-7ea7-4ace-a453-2e4cff4a11dc": 1798043473,
 "0916ad59-846f-4635-a68a-276da216a906": 1798130708,
+"0919abc2-5aad-45ef-8139-da04aea0d0b1": 1798587328,
 "09821a51-fbe6-42a7-a566-0d2b5d40fae3": 1798043473,
 "09846827-b931-4a9f-bd64-c3bb8860187b": 1798043473,
 "0994e5db-cab2-724b-a02c-2889e340abf6": 1798301117,
@@ -11485,6 +11494,7 @@
 "15c3e95c-3b21-790a-16f3-df13fbde06e5": 1798198822,
 "15c935f7-bdd3-4a58-aa6d-3686e85f8b24": 1798043473,
 "16336213-1880-482f-87d0-b15fa4141047": 1798130708,
+"16667b24-c2c9-4d08-813c-00a8339ae706": 1798587328,
 "16c75d81-08af-4d95-8dfe-15fc0516b57a": 1798043473,
 "16ca9377-715c-44e2-a0de-494e3d2bb5a3": 1798130708,
 "17acdd1f-f234-4a30-a313-34be94a1adcd": 1798130708,
@@ -11724,6 +11734,7 @@
 "7967cd44-5469-48b8-b69f-f036e4098464": 1798043473,
 "79b9582a-87bb-4540-86b9-06d2b4f30df5": 1798490118,
 "79fdda46-4ff5-42c7-b208-55f2084cdb8c": 1798043473,
+"7acccfe9-1876-46a5-b8d3-c83fd0451cbe": 1798587328,
 "7af8aa4e-ba84-49ba-bc53-19358f4564ff": 1798043473,
 "7b20b929-d9a4-4995-a472-16cd4925a877": 1798043473,
 "7ba325d9-4256-4567-83a4-8dd9c72a0d10": 1798130708,
@@ -12114,6 +12125,7 @@
 "cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063": 1798129773,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397": 1798043473,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335": 1798043473,
+"copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572": 1798587328,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern---Remote_JR111446": 1798043473,
 "corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900?ats=successfactors": 1798043473,
 "coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1": 1798486531,
@@ -13283,6 +13295,7 @@
 "jobs.smartrecruiters.com/techo-bloc/744000168741929": 1798043473,
 "jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600?ats=successfactors": 1798299623,
 "jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800?ats=successfactors": 1798299623,
+"jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400?ats=successfactors": 1798587328,
 "jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027": 1798284922,
 "kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011": 1798043473,
 "kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006": 1798043473,
