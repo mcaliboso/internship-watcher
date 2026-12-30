@@ -4971,6 +4971,18 @@
 "vansh",
 1798130708
 ],
+"brooksrunning|aianddatainnovationintern": [
+"simplify",
+1798673717
+],
+"brooksrunning|aidatainnovationintern": [
+"simplify",
+1798673717
+],
+"brooksrunning|runresearchdatascienceintern": [
+"simplify",
+1798673717
+],
 "bytedance|softwareengineerprojectinternaiagentsecurity": [
 "vansh",
 1798129773
@@ -5002,6 +5014,10 @@
 "capcom|datasciencebusinessanalyticsintern": [
 "simplify",
 1798284922
+],
+"capitalservices|datascientistintern": [
+"simplify",
+1798673717
 ],
 "capitaltechnologygroup|summerinternshipdataengineeringanddatascience": [
 "greenhouse:capitaltg",
@@ -5282,6 +5298,10 @@
 "cologix|summerinternshipbusinessintelligencedataanalytics": [
 "lever:cologix",
 1798510124
+],
+"colorfuel|softwaredeveloperintern": [
+"simplify",
+1798673717
 ],
 "commonwealthfusionsystems|internelectricalengineerrfheatingsystemsspring2027": [
 "lever:cfsenergy",
@@ -6323,6 +6343,18 @@
 "greenhouse:genevatrading",
 1798043473
 ],
+"genmab|clinicalbiomarkerdataanalyticsintern": [
+"simplify",
+1798673717
+],
+"genmab|dataengineerandanalystinterndatabricks": [
+"simplify",
+1798673717
+],
+"genmab|usmarketdatatechnologyintern": [
+"simplify",
+1798673717
+],
 "genmd|memberoftechnicalstaffinternappliedai": [
 "ashby:genmd",
 1798043473
@@ -7247,6 +7279,10 @@
 "simplify",
 1798283120
 ],
+"kineticvision|engineeringapplicationsdevelopmentcoop": [
+"simplify",
+1798673717
+],
 "kippdc|dataanalystintern": [
 "simplify",
 1798129773
@@ -7986,6 +8022,38 @@
 "mitlincolnlaboratory|tacticalautonomycoopgroup": [
 "simplify",
 1798281619
+],
+"mitre|aiengineerintern": [
+"simplify",
+1798673717
+],
+"mitre|aisolutionsarchitectintern": [
+"simplify",
+1798673717
+],
+"mitre|autonomoussystemsintern": [
+"simplify",
+1798673717
+],
+"mitre|datascienceandengineeringintern": [
+"simplify",
+1798673717
+],
+"mitre|datascienceintern": [
+"simplify",
+1798673717
+],
+"mitre|economicresearchdataanalyticsintern": [
+"simplify",
+1798673717
+],
+"mitre|generativeandagenticaiintern": [
+"simplify",
+1798673717
+],
+"mitre|trustworthyaiintern": [
+"simplify",
+1798673717
 ],
 "mitsubishielectricresearchlaboratories|3dobjectdetectionandrecognitionintern": [
 "simplify",
@@ -11139,6 +11207,10 @@
 "simplify",
 1798510124
 ],
+"univerahealthcare|collegeinternaiengineering": [
+"simplify",
+1798673717
+],
 "universityofnewmexico|studentgisanalystintern": [
 "simplify",
 1798301117
@@ -11182,6 +11254,10 @@
 "usafacts|graduateresearchdataanalystintern": [
 "greenhouse:usafacts",
 1798043473
+],
+"uvahealth|undergraduategraduateresearchassistantinternvrardeveloper": [
+"simplify",
+1798673717
 ],
 "valleynationalbank|aidatascienceintern": [
 "simplify",
@@ -11917,6 +11993,7 @@
 "7c6f4d6d-fac0-4d71-9d4e-7581db11dc33": 1798130708,
 "7cc3dd48-631f-45ec-ae95-46c7cf05b160": 1798043473,
 "7d1080e7-395c-41ea-b166-641094725747": 1798130708,
+"7d3f164f-5454-4a9d-aee1-ca8a9f036741": 1798673717,
 "7d69cf8a-06fd-4f05-bd84-27149db29c4d": 1798043473,
 "7dd9877a-9009-408d-aa50-623cd5153f70": 1798043473,
 "7f4d702f-2ac0-4a54-b376-7d7d5211fa8d": 1798043473,
@@ -12173,6 +12250,9 @@
 "careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700?ats=successfactors": 1798043473,
 "careers.basco.com/job/Wauwatosa-Intern-Software-Engineer-WI-53222/1460742100?ats=successfactors": 1798486531,
 "careers.brightstarlottery.com/job/Providence-Automation-Analyst-Intern-RI-02903/1459303533?ats=successfactors": 1798486531,
+"careers.brooksrunning.com/us/en/job/P-100095": 1798673717,
+"careers.brooksrunning.com/us/en/job/P-100098": 1798673717,
+"careers.brooksrunning.com/us/en/job/P-100099": 1798673717,
 "careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733?ats=successfactors": 1798043473,
 "careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757?ats=successfactors": 1798283120,
 "careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157?ats=successfactors": 1798283120,
@@ -12184,6 +12264,9 @@
 "careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833?ats=successfactors": 1798283120,
 "careers.essilorluxottica.com/job/Mason-EyeMed-Claims-Operations-Strategy-&-Innovation-Summer-2027-Intern-OH-45040/1457797533?ats=successfactors": 1798283120,
 "careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900?ats=successfactors": 1798488318,
+"careers.genmab.com/global/en/job/R18523": 1798673717,
+"careers.genmab.com/global/en/job/R18979": 1798673717,
+"careers.genmab.com/global/en/job/R19035": 1798673717,
 "careers.honda.com/us/en/job/13758": 1798043473,
 "careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000?ats=successfactors": 1798283120,
 "careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200?ats=successfactors": 1798283120,
@@ -12256,6 +12339,15 @@
 "careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600?ats=successfactors": 1798281619,
 "careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600?ats=successfactors": 1798281619,
 "careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400?ats=successfactors": 1798283120,
+"careers.mitre.org/us/en/job/R117620": 1798673717,
+"careers.mitre.org/us/en/job/R117632": 1798673717,
+"careers.mitre.org/us/en/job/R117661": 1798673717,
+"careers.mitre.org/us/en/job/R117720": 1798673717,
+"careers.mitre.org/us/en/job/R117733": 1798673717,
+"careers.mitre.org/us/en/job/R117796": 1798673717,
+"careers.mitre.org/us/en/job/R117833": 1798673717,
+"careers.mitre.org/us/en/job/R118139": 1798673717,
+"careers.mitre.org/us/en/job/R118209": 1798673717,
 "careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us": 1798043473,
 "careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900?ats=successfactors": 1798287021,
 "careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800?ats=successfactors": 1798287021,
@@ -12272,6 +12364,8 @@
 "careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300?ats=successfactors": 1798281619,
 "careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500?ats=successfactors": 1798283120,
 "careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855?ats=successfactors": 1798283120,
+"careers.univerahealthcare.com/us/en/job/JR104463": 1798673717,
+"careers.uvahealth.org/us/en/job/R0089451": 1798673717,
 "careers.wagner-group.com/Wagner_Spray_Tech_Corp/job/Plymouth-Analytics-and-AI-Intern-MN-55447/1467977933?ats=successfactors": 1798490118,
 "careers.wecenergygroup.com/job/Green-Bay-Intern-GIS-and-Survey-Mapping-WI-54307-9001/1461432500?ats=successfactors": 1798490118,
 "careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100?ats=successfactors": 1798043473,
@@ -12303,6 +12397,7 @@
 "chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway": 1798301117,
 "chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway": 1798301117,
 "cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063": 1798129773,
+"colorfuel.bamboohr.com/careers/59": 1798673717,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397": 1798043473,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335": 1798043473,
 "copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113572": 1798587328,
@@ -12317,6 +12412,7 @@
 "d2ad1427-89aa-404d-8678-7b8e6dace5e2": 1798043473,
 "d2bdaa5d-e8b1-4605-b23c-e34019611e5e": 1798043473,
 "d2d0a311-b102-4fda-b537-1a8e926b55c7": 1798043473,
+"d2e5186c-bd2b-4f25-b7b2-f7dcd02526e0": 1798673717,
 "d37b562e-1487-4cc9-8cc4-d95be5cacd55": 1798169719,
 "d3a40705-2e66-4ed0-8bf1-f5fe4bb6dfc3": 1798130708,
 "d4184c04-b963-489a-9a0b-91bc57d6267e": 1798043473,
