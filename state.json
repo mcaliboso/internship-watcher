@@ -58,7 +58,7 @@
 "seeded": true
 },
 "ashby:Hippocratic%20AI": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Hippocratic AI"
 },
 "ashby:Kognitos": {
@@ -102,7 +102,7 @@
 "seeded": true
 },
 "ashby:Remedy%20Scientific": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Remedy Scientific"
 },
 "ashby:Sierra": {
@@ -114,7 +114,7 @@
 "seeded": true
 },
 "ashby:Superhuman%20Platform%20Inc": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Superhuman"
 },
 "ashby:Talos-Trading": {
@@ -126,7 +126,7 @@
 "seeded": true
 },
 "ashby:Verne%20Robotics": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Verne Robotics"
 },
 "ashby:Zello": {
@@ -162,7 +162,7 @@
 "seeded": true
 },
 "ashby:ai-bio": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Substrate Bio"
 },
 "ashby:airspace-intelligence.com": {
@@ -262,7 +262,7 @@
 "seeded": true
 },
 "ashby:atomicsemi": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Atomic Semi"
 },
 "ashby:aurora-operations-inc": {
@@ -302,7 +302,7 @@
 "seeded": true
 },
 "ashby:beaconsoftware": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Beacon Software"
 },
 "ashby:bedrock-robotics": {
@@ -366,7 +366,7 @@
 "seeded": true
 },
 "ashby:brightstar-ai": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Brightstar.AI"
 },
 "ashby:build-ai": {
@@ -390,7 +390,7 @@
 "seeded": true
 },
 "ashby:chainlink-labs": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Chainlink Labs"
 },
 "ashby:chartahealth": {
@@ -554,7 +554,7 @@
 "seeded": true
 },
 "ashby:egra": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Egra"
 },
 "ashby:eightsleep": {
@@ -606,7 +606,7 @@
 "seeded": true
 },
 "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Shield AI"
 },
 "ashby:fab2": {
@@ -630,7 +630,7 @@
 "seeded": true
 },
 "ashby:firetiger": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Firetiger"
 },
 "ashby:first-resonance": {
@@ -822,7 +822,7 @@
 "seeded": true
 },
 "ashby:inspiration-commerce-group": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Inspiration Commerce Group"
 },
 "ashby:instil": {
@@ -890,7 +890,7 @@
 "seeded": true
 },
 "ashby:lendable": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Lendable"
 },
 "ashby:light-inc": {
@@ -926,7 +926,7 @@
 "seeded": true
 },
 "ashby:maximor": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Maximor AI"
 },
 "ashby:maxinsights": {
@@ -982,7 +982,7 @@
 "seeded": true
 },
 "ashby:mtesting.ai": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Mistral AI"
 },
 "ashby:mubit": {
@@ -1062,7 +1062,7 @@
 "seeded": true
 },
 "ashby:oligo": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Oligo Space"
 },
 "ashby:olix": {
@@ -1118,7 +1118,7 @@
 "seeded": true
 },
 "ashby:parabola-io": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Parabola"
 },
 "ashby:parspec": {
@@ -1386,7 +1386,7 @@
 "seeded": true
 },
 "ashby:skyband%20systems": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Skyband Systems"
 },
 "ashby:skydio": {
@@ -1482,7 +1482,7 @@
 "seeded": true
 },
 "ashby:the%20browser%20company": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "The Browser Company"
 },
 "ashby:the-exploration-company": {
@@ -1490,7 +1490,7 @@
 "seeded": true
 },
 "ashby:the-robotics-company": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "The Robotics Company"
 },
 "ashby:tldraw": {
@@ -1554,7 +1554,7 @@
 "seeded": true
 },
 "ashby:veeda-labs": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Veeda AI"
 },
 "ashby:vendelux": {
@@ -1606,7 +1606,7 @@
 "seeded": true
 },
 "ashby:whatnot": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "WhatNot"
 },
 "ashby:windborne-systems": {
@@ -1654,7 +1654,7 @@
 "seeded": true
 },
 "greenhouse:60decibelsinc": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "60decibelsinc"
 },
 "greenhouse:accuweather": {
@@ -1710,7 +1710,7 @@
 "seeded": true
 },
 "greenhouse:amca": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "AMCA"
 },
 "greenhouse:amendconsulting": {
@@ -1738,7 +1738,7 @@
 "seeded": true
 },
 "greenhouse:aperaaiinc": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Apera AI"
 },
 "greenhouse:appian": {
@@ -1746,7 +1746,7 @@
 "seeded": true
 },
 "greenhouse:appliedintuition": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Applied Intuition"
 },
 "greenhouse:apptronik": {
@@ -1770,7 +1770,7 @@
 "seeded": true
 },
 "greenhouse:arine": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Arine"
 },
 "greenhouse:artefactlinkedin": {
@@ -1886,7 +1886,7 @@
 "seeded": true
 },
 "greenhouse:breezeairways": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Breeze Airways"
 },
 "greenhouse:brevium": {
@@ -2106,7 +2106,7 @@
 "seeded": true
 },
 "greenhouse:drivewealth": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "DriveWealth"
 },
 "greenhouse:drweng": {
@@ -2354,7 +2354,7 @@
 "seeded": true
 },
 "greenhouse:glossgenius": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "GlossGenius"
 },
 "greenhouse:gofundme": {
@@ -2491,7 +2491,7 @@
 "seeded": true
 },
 "greenhouse:iherb": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "iHerb"
 },
 "greenhouse:imanage": {
@@ -2652,7 +2652,7 @@
 "seeded": true
 },
 "greenhouse:maintainx": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "MaintainX"
 },
 "greenhouse:mavensecuritiesholdingltd": {
@@ -2664,7 +2664,7 @@
 "seeded": true
 },
 "greenhouse:memphismeats": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Memphis Meats"
 },
 "greenhouse:memx": {
@@ -2888,7 +2888,7 @@
 "seeded": true
 },
 "greenhouse:postman": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Postman"
 },
 "greenhouse:premierautomation": {
@@ -2896,7 +2896,7 @@
 "seeded": true
 },
 "greenhouse:pretiuminternships2027": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Pretium"
 },
 "greenhouse:profluent": {
@@ -3032,7 +3032,7 @@
 "seeded": true
 },
 "greenhouse:shein": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "SHEIN"
 },
 "greenhouse:sigmacomputing": {
@@ -3325,7 +3325,7 @@
 "seeded": true
 },
 "greenhouse:visiersolutionsinc": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Visier Solutions"
 },
 "greenhouse:vmax": {
@@ -3381,7 +3381,7 @@
 "seeded": true
 },
 "greenhouse:xai": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "xAI"
 },
 "greenhouse:xairatherapeutics": {
@@ -3449,7 +3449,7 @@
 "seeded": true
 },
 "lever:Xpansiv": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Xpansiv"
 },
 "lever:acceldata": {
@@ -3509,7 +3509,7 @@
 "seeded": true
 },
 "lever:calstart": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "CALSTART"
 },
 "lever:camstex": {
@@ -3941,7 +3941,7 @@
 "seeded": true
 },
 "lever:zushealth": {
-"dead": 1798043473,
+"dead": 1798648519,
 "name": "Zus Health"
 }
 },
