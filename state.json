@@ -1469,6 +1469,10 @@
 "name": "TensorWave",
 "seeded": true
 },
+"ashby:terac": {
+"name": "Terac",
+"seeded": true
+},
 "ashby:terminal": {
 "name": "Terminal",
 "seeded": true
@@ -6495,6 +6499,14 @@
 "ashby:hadrian-automation",
 1798043473
 ],
+"haemonetics|serviceorganalyticsintern": [
+"simplify",
+1798661440
+],
+"haemonetics|softwaredevelopmentinternrd": [
+"simplify",
+1798661440
+],
 "halff|gisinterninfrastructuremanagementdataanalytics": [
 "simplify",
 1798213222
@@ -10079,6 +10091,10 @@
 "greenhouse:sigmacomputing",
 1798043473
 ],
+"sigsauer|electricalengineeringintern": [
+"simplify",
+1798661440
+],
 "silnahealth|aideploymentanalystintern": [
 "vansh",
 1798129773
@@ -10659,6 +10675,10 @@
 "vansh",
 1798043473
 ],
+"terac|engineeringintern": [
+"simplify",
+1798661440
+],
 "teradyne|aiengineerintern": [
 "simplify",
 1798299623
@@ -11090,6 +11110,10 @@
 "unanet|aidatastrategyintern": [
 "vansh",
 1798043473
+],
+"unitedairlines|digitaltechnologyintern": [
+"simplify",
+1798661440
 ],
 "unitededucators|dataengineerintern": [
 "vansh",
@@ -11791,6 +11815,7 @@
 "58cb9e6d-c026-4318-8f0f-4f34ca159292": 1798043473,
 "59578b73-571f-462d-a3d2-5f19b1ee6ed8": 1798130708,
 "598950fa-5bda-404b-909e-6d00db383e6a": 1798043473,
+"5a7820f1-90f6-4c52-a749-d8b4a8fdf137": 1798661440,
 "5aad1970-d552-4de6-a677-4ecee946508e": 1798043473,
 "5b08e2df-c9db-4831-aece-67d89e744796": 1798043473,
 "5b5a8899-71d5-adab-fbe4-0ef527e247f9": 1798299623,
@@ -11954,6 +11979,7 @@
 "9d275e39-e62b-4ee6-9625-97a3ca6b88fe": 1798043473,
 "9d308f2f-7a8a-4f04-b24e-bc6353875cfa": 1798130708,
 "9db49695-8ec8-40ad-b780-c73bb4594567": 1798043473,
+"9ec422f8-2ba7-4e60-983b-b473bf030bd6": 1798661440,
 "9f25824f-486e-4d3a-b444-116b474619d7": 1798043473,
 "9f7caf0b-46ff-49ab-ae78-62deadec106e": 1798043473,
 "9fec917d-229f-4d2d-9148-3856840da8d2": 1798043473,
@@ -13343,6 +13369,8 @@
 "gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891": 1798043473,
 "gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437": 1798129773,
 "gvf.bamboohr.com/careers/251": 1798043473,
+"haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359": 1798661440,
+"haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354": 1798661440,
 "hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27043": 1798043473,
 "henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel": 1798301117,
 "henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel": 1798301117,
@@ -13748,6 +13776,7 @@
 "trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Silver-Spring-Maryland/Software-Application-Developer-Intern-for-GOES-R-Series-Satellites_R3002572": 1798488318,
 "tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2": 1798598425,
 "tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2": 1798598425,
+"united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602": 1798661440,
 "unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm": 1798301117,
 "unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm": 1798301117,
 "unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm": 1798301117,
