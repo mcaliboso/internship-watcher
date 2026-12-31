@@ -2659,6 +2659,10 @@
 "dead": 1798648519,
 "name": "MaintainX"
 },
+"greenhouse:marinomanagementllc": {
+"name": "Dalio Family Office",
+"seeded": true
+},
 "greenhouse:mavensecuritiesholdingltd": {
 "name": "Maven Securities",
 "seeded": true
@@ -5534,6 +5538,14 @@
 "daliofamilyoffice|dataintern": [
 "vansh",
 1798674620
+],
+"daliofamilyoffice|datainternsummer2027": [
+"greenhouse:marinomanagementllc",
+1798677318
+],
+"daliofamilyoffice|knowledgeengineerintern": [
+"simplify",
+1798677318
 ],
 "dallasmavericks|businessanalyticsintern": [
 "simplify",
@@ -10479,6 +10491,10 @@
 "simplify",
 1798301117
 ],
+"stateofiowa|engineeringdataanalyticsintern": [
+"simplify",
+1798677318
+],
 "statestreet|productinterndataintelligence": [
 "simplify",
 1798043473
@@ -10927,6 +10943,14 @@
 "greenhouse:thealleninstitute",
 1798130708
 ],
+"thechurchofjesuschristoflatterdaysaints|dataanalyticsinternmeetinghousefacilities": [
+"simplify",
+1798677318
+],
+"thechurchofjesuschristoflatterdaysaints|datascientistintern": [
+"simplify",
+1798677318
+],
 "thedaveytreeexpertcompany|gisintern": [
 "simplify",
 1798284922
@@ -11219,6 +11243,14 @@
 "simplify",
 1798598425
 ],
+"tucsonelectricpower|enterprisedataanalyticsinterninformationsystems": [
+"simplify",
+1798677318
+],
+"tucsonelectricpower|studentinternisenterprisedataanalytics": [
+"simplify",
+1798677318
+],
 "twentysixdefense|embeddedsoftwareengineerintern": [
 "simplify",
 1798043473
@@ -11506,6 +11538,10 @@
 "wayve|internspatialai": [
 "ashby:wayve",
 1798043473
+],
+"wcirbcalifornia|dataresearchinterndataanalytics": [
+"simplify",
+1798677318
 ],
 "weave|dataengineerintern": [
 "vansh",
@@ -12275,6 +12311,7 @@
 "baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1": 1798043473,
 "baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1": 1798130708,
 "baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1": 1798043473,
+"bb244608-e6f4-40bb-bc83-efdedb8af462": 1798677318,
 "bd05ed91-5452-4e83-8698-f1445aa50912": 1798043473,
 "bd4056f5-e391-4d27-9314-70122a4fa34c": 1798043473,
 "bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0": 1798043473,
@@ -12614,6 +12651,8 @@
 "energytransfer.wd503.myworkdayjobs.com/sunoco/job/Dallas-Texas/Intern---Data-Analytics_JR_2610003384-1": 1798147735,
 "energytransfer.wd503.myworkdayjobs.com/sunoco/job/Newtown-Square-Pennsylvania/Intern---Scheduling_JR_2610003874-1": 1798147735,
 "eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291": 1798229119,
+"epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723": 1798677318,
+"epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728": 1798677318,
 "ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274": 1798043473,
 "explore.jobs.netflix.net/careers/job/790320138886": 1798043473,
 "explore.jobs.netflix.net/careers/job/790320171999": 1798043473,
@@ -12965,6 +13004,8 @@
 "gh:6293648004": 1798043473,
 "gh:6301295004": 1798129773,
 "gh:6301906004": 1798129773,
+"gh:6307409004": 1798677318,
+"gh:6307415004": 1798677318,
 "gh:6440066002": 1798043473,
 "gh:6514169003": 1798130708,
 "gh:6569018003": 1798043473,
@@ -13849,6 +13890,7 @@
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4748029": 1798043473,
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4754187": 1798129773,
 "recruiting.paylocity.com/Recruiting/Jobs/Details/4755845": 1798500918,
+"recruiting.paylocity.com/Recruiting/Jobs/Details/4758713": 1798677318,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3": 1798330223,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421": 1798328117,
 "recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea": 1798301117,
@@ -13984,6 +14026,8 @@
 "techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027": 1798043473,
 "tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545": 1798043473,
 "tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1": 1798043473,
+"tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597": 1798677318,
+"tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598": 1798677318,
 "thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938": 1798043473,
 "thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059": 1798129773,
 "tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236": 1798043473,
@@ -14010,6 +14054,7 @@
 "www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578": 1798043473,
 "www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0": 1798332020,
 "www.governmentjobs.com/careers/huntsville/jobs/5584640-0": 1798317620,
+"www.governmentjobs.com/careers/iowa/jobs/5593990-0": 1798677318,
 "www.governmentjobs.com/careers/mountainview/jobs/5576983-0": 1798317620,
 "www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850?ats=successfactors": 1798284922,
 "www.metacareers.com/jobs/1019098644606906": 1798043473,
