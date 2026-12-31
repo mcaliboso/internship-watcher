@@ -7861,6 +7861,10 @@
 "simplify",
 1798043473
 ],
+"microsoft|researchinternazureresearchsystems": [
+"simplify",
+1798749318
+],
 "microsoft|researchinternefficientai": [
 "simplify",
 1798043473
@@ -8760,6 +8764,10 @@
 "overviewenergy|embeddedsystemsintern": [
 "vansh",
 1798130708
+],
+"overwatchimaging|computervisioninterncomputervisionai": [
+"simplify",
+1798749318
 ],
 "paccar|dataanalystintern": [
 "vansh",
@@ -9780,6 +9788,10 @@
 "samsungresearchamerica|2027summerinternwirelessconnectivityaiincubationresearch": [
 "greenhouse:samsungresearchamericainternship",
 1798043473
+],
+"samsungresearchamerica|informationtheoreticfoundationsofondeviceintelligenceintern": [
+"simplify",
+1798749318
 ],
 "samsungresearchamerica|researchinternagenticbrowserresearchengineer": [
 "simplify",
@@ -12318,6 +12330,7 @@
 "apply.careers.microsoft.com/careers/job/1970393557141753": 1798043473,
 "apply.careers.microsoft.com/careers/job/1970393557158988": 1798129773,
 "apply.careers.microsoft.com/careers/job/1970393557167996": 1798488318,
+"apply.careers.microsoft.com/careers/job/1970393557168499": 1798749318,
 "apply.careers.microsoft.com/careers/job/1970393557168603": 1798686317,
 "apply.workable.com/altrenai/j/263B34D737/apply": 1798510124,
 "apply.workable.com/altrenai/j/AC536E5EE2/apply": 1798510124,
@@ -13303,6 +13316,7 @@
 "gh:8985097002": 1798043473,
 "gh:8989888002": 1798130708,
 "gh:8993554002": 1798129773,
+"gh:8993715002": 1798749318,
 "gh:8994178002": 1798129773,
 "gh:8995772002": 1798043473,
 "gh:9001225002": 1798734627,
@@ -13940,6 +13954,7 @@
 "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420": 1798510124,
 "opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800?ats=successfactors": 1798283120,
 "oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Student-LVFS-Web-Developer----CASS-Software-Development-Group_JR0002266": 1798043473,
+"overwatchimaging.bamboohr.com/careers/102": 1798749318,
 "pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117": 1798043473,
 "palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite": 1798287021,
 "parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936": 1798575021,
